@@ -14,6 +14,20 @@
     "source": "library"
   },
   {
+    "id": "27798",
+    "title": "Stockings for Seniors",
+    "date": "2026-12-01",
+    "start": "2026-12-01T13:00:00",
+    "end": null,
+    "location": "Wingate Residences at Needham",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27798&month=12&year=2026&day=1&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "teen-room-gaming-afternoon-6",
     "title": "Teen Room Gaming Afternoon",
     "date": "2026-12-01",
@@ -40,6 +54,34 @@
     ],
     "description": "Calling all coders! Come join our  introductory Block Coding Club for 8-12 year olds. We will be using Fiero Club gamified lessons to explore block coding (think Scratch!) as a group. All levels of experience are welcome. \u00a0Snacks will be provided.",
     "source": "library"
+  },
+  {
+    "id": "27835",
+    "title": "Art Activity Night: Pop-Up Greeting Cards",
+    "date": "2026-12-01",
+    "start": "2026-12-01T18:30:00",
+    "end": "2026-12-01T20:00:00",
+    "location": "Needham Free Public Library",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27835&month=12&year=2026&day=1&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27851",
+    "title": "PLANNING BOARD - HYBRID",
+    "date": "2026-12-01",
+    "start": "2026-12-01T19:00:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: Meeting ID: 880 4672 5264",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27851&month=12&year=2026&day=1&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "NEEDHAM PLANNING BOARD Tuesday, December 1, 2026 7:00 p.m. Charles River Room Public Services Administration Building 500 Dedham Avenue, Needham, MA AND Virtual Meeting using Zoom Meeting ID: 880 4672 5264",
+    "source": "town"
   },
   {
     "id": "make-music-with-stacey-peasley-86",
@@ -84,6 +126,62 @@
     "source": "library"
   },
   {
+    "id": "27848",
+    "title": "RAIL TRAIL ADVISORY COMMITTEE",
+    "date": "2026-12-02",
+    "start": "2026-12-02T16:00:00",
+    "end": null,
+    "location": "Zoom meeting: https://needham-k12-ma-us.zoom.us/j/86246047157?pwd=6KMaEeSTFuZgXPdx6gIUyUgNsGmyJF.1",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27848&month=12&year=2026&day=2&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27852",
+    "title": "Needham High School Council Meeting (REVISED 11/30/2026)",
+    "date": "2026-12-02",
+    "start": "2026-12-02T17:30:00",
+    "end": "2026-12-02T18:45:00",
+    "location": "NHS - Main Office Conference Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27852&month=12&year=2026&day=2&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Needham High School School Council Meeting (Revised 11/30/2026) December 2, 2026 5:30 p.m. \u2013 6:45 p.m. NHS - Main Office Conference Room Agenda 5:30-5:40 Welcome and Introductions 5:40-6:30 Policies for 2027-28 6:30-6:40 NHS Updates 6:40-6:45 Wrap Up and Look Ahead",
+    "source": "town"
+  },
+  {
+    "id": "27840",
+    "title": "Women in World Jazz",
+    "date": "2026-12-02",
+    "start": "2026-12-02T18:30:00",
+    "end": "2026-12-02T21:00:00",
+    "location": "Needham Golf Club",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27840&month=12&year=2026&day=2&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27857",
+    "title": "Needham Council for Arts and Culture (Cancelled 12/2/2026)",
+    "date": "2026-12-02",
+    "start": "2026-12-02T19:00:00",
+    "end": null,
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27857&month=12&year=2026&day=2&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "dance-me-a-story-with-jldc-2",
     "title": "Dance Me a Story with JLDC",
     "date": "2026-12-03",
@@ -96,6 +194,20 @@
     ],
     "description": "A story and dancing for children ages 1 to 5.\r\n\r\nWith Joanne Langione Dance Center https://jldancecenter. com/specialevents/",
     "source": "library"
+  },
+  {
+    "id": "27825",
+    "title": "Needham Community Council's Holiday Boutique",
+    "date": "2026-12-03",
+    "start": "2026-12-03T10:00:00",
+    "end": "2026-12-03T18:00:00",
+    "location": "Needham Community Council",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27825&month=12&year=2026&day=3&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "fine-motor-skills-5",
@@ -126,6 +238,20 @@
     "source": "library"
   },
   {
+    "id": "27860",
+    "title": "CLIMATE ACTION COMMITTEE (Hybrid)",
+    "date": "2026-12-03",
+    "start": "2026-12-03T18:00:00",
+    "end": null,
+    "location": "In Person: Webster Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/85845480745? pwd=aHbRcObZA7QHvRFRWFua9QOofbOG33.1 (Webinar ID # 858 4548 0745)",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27860&month=12&year=2026&day=3&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "CLIMATE ACTION COMMITTEE TOWN OF NEEDHAM, MASSACHUSETTS MEETING AGENDA December 3, 2026, 6:00 p.m. HYBRID Webster Room, Public Service Administration Building 500 Dedham Ave, Needham MA 02492 or https://needham-k12-ma-us.zoom.us/j/85845480745?pwd=aHbRcObZA7QHvRFRWFua9QOofbOG33.1 (Webinar ID # 858 4548 0745)",
+    "source": "town"
+  },
+  {
     "id": "how-to-support-your-child-as-they-learn-to-read-2-2",
     "title": "How Do I Know If My Child is Struggling to Read?",
     "date": "2026-12-03",
@@ -139,6 +265,62 @@
     ],
     "description": "Nancy Duggan, Executive Director of Decoding Dyslexia, and Dr. Norma Hancock, Postdoctoral Research Fellow in Mass General Brigham\u2019s SAiL Literacy Lab, will guide you through essential early language and literacy skills and actionable steps to take if your child is struggling to read.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27858",
+    "title": "CONSERVATION COMMISSION",
+    "date": "2026-12-03",
+    "start": "2026-12-03T19:00:00",
+    "end": null,
+    "location": "Zoom Webinar ID: 856 7743 6569 https://needham-k12-ma-us.zoom.us/j/85677436569",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27858&month=12&year=2026&day=3&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27846",
+    "title": "Eliot School Council",
+    "date": "2026-12-04",
+    "start": "2026-12-04T07:20:00",
+    "end": null,
+    "location": "Eliot Elementary School Conference Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27846&month=12&year=2026&day=4&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27859",
+    "title": "NEWMAN SCHOOL COUNCIL ADVISORY AGENDA (CANCELLED 12/2/26)",
+    "date": "2026-12-04",
+    "start": "2026-12-04T07:45:00",
+    "end": null,
+    "location": "Location: Newman Conference Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27859&month=12&year=2026&day=4&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "CANCELLED 12/2/2026, RESCHEDULED FOR 12/11 NEWMAN SCHOOL COUNCIL ADVISORY AGENDA Meeting Date: Friday, December 4, 2026 Time: 7:45 am Location: Newman Conference Room Topics: Updates on Newman School Improvement Plan",
+    "source": "town"
+  },
+  {
+    "id": "27862",
+    "title": "REVISED - Council of Economic Advisors  Subcommittee on Commercial Use Definitions Remote only meeting via Zoom webinar",
+    "date": "2026-12-04",
+    "start": "2026-12-04T09:30:00",
+    "end": "2026-12-04T10:30:00",
+    "location": "Zoom Link: https://needham-k12-ma-us.zoom.us/j/86137501040 Webinar ID: 861 3750 1040",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27862&month=12&year=2026&day=4&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "sensory-storytime-64",
@@ -155,6 +337,34 @@
     "source": "library"
   },
   {
+    "id": "27827",
+    "title": "Needham Community Council's Holiday Boutique",
+    "date": "2026-12-04",
+    "start": "2026-12-04T10:00:00",
+    "end": "2026-12-04T16:00:00",
+    "location": "Needham Community Council",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27827&month=12&year=2026&day=4&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27818",
+    "title": "Wreath Sale",
+    "date": "2026-12-05",
+    "start": "2026-12-05T09:00:00",
+    "end": "2026-12-05T13:00:00",
+    "location": "Congregational Church of Needham",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27818&month=12&year=2026&day=5&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "gwendolyns-nutty-nutcracker",
     "title": "Gwendolyn's Nutty Nutcracker",
     "date": "2026-12-05",
@@ -167,6 +377,20 @@
     ],
     "description": "Local author David Ira Rottenberg will read his book, \"Gwendolyn's Nutty Nutcracker. \" He will be joined by local ballet students from the Community Dance Academy at Walnut Hill who will perform a delightful stage version of the story. Meet the author, meet the dancers! Wear your tutus! Fun for all!Best for ages 3 to 10.",
     "source": "library"
+  },
+  {
+    "id": "27828",
+    "title": "Needham Community Council's Holiday Boutique",
+    "date": "2026-12-05",
+    "start": "2026-12-05T10:00:00",
+    "end": "2026-12-05T14:00:00",
+    "location": "Needham Community Council",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27828&month=12&year=2026&day=5&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "chinese-storytime-39",
@@ -211,6 +435,48 @@
     "source": "library"
   },
   {
+    "id": "27780",
+    "title": "Annual Blue Tree Lighting",
+    "date": "2026-12-05",
+    "start": "2026-12-05T17:00:00",
+    "end": "2026-12-05T18:15:00",
+    "location": "Needham Town Common (in front of Town Hall)",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27780&month=12&year=2026&day=5&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27578",
+    "title": "(LG) Needham Women's Club Holiday House Tour",
+    "date": "2026-12-06",
+    "start": null,
+    "end": null,
+    "location": "Large sign facing the Public Library",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27578&month=12&year=2026&day=6&calType=0",
+    "tags": [
+      "memorial-park-trustees-sign-board"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27787",
+    "title": "5th Masonic District Community Blood Drive",
+    "date": "2026-12-06",
+    "start": "2026-12-06T08:00:00",
+    "end": "2026-12-06T13:30:00",
+    "location": "Needham Masonic Hall",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27787&month=12&year=2026&day=6&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "boston-classical-guitar-society-community-series-john-muratorie",
     "title": "Boston Classical Guitar Society Community Series- John Muratore",
     "date": "2026-12-06",
@@ -223,6 +489,20 @@
     ],
     "description": "Boston Classical Guitar Society Community Series- John MuratoreHighly acclaimed classical guitarist John Muratore performs regularly as a solo recitalist, concerto soloist and chamber musician. As a solo artist he has appeared extensively throughout the United States, Canada, Europe and Russia.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27853",
+    "title": "Christmas Concert",
+    "date": "2026-12-06",
+    "start": "2026-12-06T16:00:00",
+    "end": null,
+    "location": "Congregational Church of Needham UCC",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27853&month=12&year=2026&day=6&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "preschool-palooza-288",
@@ -239,6 +519,48 @@
     "source": "library"
   },
   {
+    "id": "27849",
+    "title": "Chanukah Celebration and Menorah Lighting",
+    "date": "2026-12-07",
+    "start": "2026-12-07T18:00:00",
+    "end": null,
+    "location": "In front of Needham Town Hall",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27849&month=12&year=2026&day=7&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27866",
+    "title": "Permanent Public Building Committee - Hybrid",
+    "date": "2026-12-07",
+    "start": "2026-12-07T19:30:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: MEETING ID # 857 4856 0866**",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27866&month=12&year=2026&day=7&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Town of Needham Permanent Public Building Committee Proposed Agenda Monday, December 7, 2026 at 7:30 PM at the Public Services Administration Bldg, Charles River Room, 500 Dedham Avenue, Needham MA and on Zoom Cloud Meetings Under Governor Baker\u2019s emergency \u201cOrder Suspending Certain Provisions of the Open Meeting Law G.L. c. 30A, S20,\u201d, issued March 12, 2020 and in effect until termination, meeting of public bodies may be conducted virtually provided that adequate access is provided to the public. On March 28, 2025, the remote public meeting provision was extended through June 30, 2027. To view this virtual meeting on your computer, at the above date and time, go to www.zoom.us, click \u201cJoin a Meeting\u201d and enter the Meeting ID: 857-4856-0866 7:30 PM In Person and on Zoom Cloud Meetings **PLEASE NOTE MEETING ID # 857 4856 0866** Note: Public Comments on the Pollard Middle School Project will be taken up in the Pollard Middle School / School Building Committee meeting.",
+    "source": "town"
+  },
+  {
+    "id": "27867",
+    "title": "School Building Committee for the Pollard Middle School (Hybrid)",
+    "date": "2026-12-07",
+    "start": "2026-12-07T19:45:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: MEETING ID # 857 4856 0866",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27867&month=12&year=2026&day=7&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Town of Needham School Building Committee for the Pollard Middle School Proposed Agenda Monday, December 7, 2026 at 7:45 PM at Public Services Administration Bldg, Charles River Room, 500 Dedham Avenue, Needham MA and on Zoom Cloud Meetings Under Governor Baker\u2019s emergency \u201cOrder Suspending Certain Provisions of the Open Meeting Law G.L. c. 30A, S20,\u201d, issued March 12, 2020 and in effect until termination, meeting of public bodies may be conducted virtually provided that adequate access is provided to the public. On March 28, 2025, the remote public meeting provision was extended through June 30, 2027. To view this virtual meeting on your computer, at the above date and time, go to www.zoom.us, click \u201cJoin a Meeting\u201d and enter the Meeting ID: 857-4856-0866 7:45 PM In Person and on Zoom Cloud Meetings **PLEASE NOTE MEETING ID # 857 4856 0866**",
+    "source": "town"
+  },
+  {
     "id": "budding-bookworms-160",
     "title": "Budding Bookworms",
     "date": "2026-12-08",
@@ -251,6 +573,20 @@
     ],
     "description": "A Storytime just for baby from newborn to not-yet walking and their caregivers. \u00a0 Rhymes, stories, fingerplays, and bounces in the Storytime room. \u00a0 Size is limited, registration required.",
     "source": "library"
+  },
+  {
+    "id": "27861",
+    "title": "Historic District Commission - Hybrid(Revised Clerical Error)",
+    "date": "2026-12-08",
+    "start": "2026-12-08T13:00:00",
+    "end": null,
+    "location": "In Person: Great Plain Room Via Zoom: Link: https://needham-k12-ma-us.zoom.us/s/87550253771 Webinar ID: 875 5025 3771 Passcode: 840235",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27861&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Historic District Commission REVISED Meeting Agenda 1:00 p.m. December 8, 2026 Town Hall Great Plain Room 1471 Highland Avenue, Needham, MA To listen and view this virtual meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: Link: https://needham-k12-ma-us.zoom.us/s/87550253771 Webinar ID: 875 5025 3771 Passcode: 840235 One-Tap Mobile: +13052241968,,87550253771# AGENDA 1. Prior Meeting Minutes 2. Update on proposed James Smith House Local Historic District 3. Review of Proposed Intake Application 4. Discussion of Proposed Regulations \u2013 Continued REVISED AGENDA POSTED 12/1/2026 @ 2:55PM by KTP",
+    "source": "town"
   },
   {
     "id": "needle-felted-yeti-keychains-with-pop-up-art-school-teen-program",
@@ -279,6 +615,160 @@
     ],
     "description": "Calling all coders! Come join our  introductory Block Coding Club for 8-12 year olds. We will be using Fiero Club gamified lessons to explore block coding (think Scratch!) as a group. All levels of experience are welcome. \u00a0Snacks will be provided.",
     "source": "library"
+  },
+  {
+    "id": "27850",
+    "title": "Chanukah Party",
+    "date": "2026-12-08",
+    "start": "2026-12-08T17:30:00",
+    "end": "2026-12-08T19:30:00",
+    "location": "Chabad Jewish Center",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27850&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27877",
+    "title": "School Committee Hybrid Meeting (REVISED 12/4/2026)",
+    "date": "2026-12-08",
+    "start": "2026-12-08T17:30:00",
+    "end": null,
+    "location": "In Person: Broadmeadow Elementary School Performance Center Remote: Watch: The meeting will be broadcast on the Needham Channel and livestreamed at https://needhamchannel.org Comment: Public comment may be given in person or virtually using this Zoom link: https://needham-k12-ma-us.zoom.us/j/83456139786 Please note: The Zoom webinar will close immediately following public comment.",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27877&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Needham School Committee Hybrid Meeting December 8, 2026 at 5:30 p.m. - REVISED Broadmeadow Elementary School Performance Center 120 Broad Meadow Road, Needham, MA 02492 Watch: The meeting will be broadcast on the Needham Channel and livestreamed at https://needhamchannel.org Comment: Public comment may be given in person or virtually using this Zoom link: https://needham-k12-ma-us.zoom.us/j/83456139786 Please note: The Zoom webinar will close immediately following public comment.",
+    "source": "town"
+  },
+  {
+    "id": "27876",
+    "title": "SELECT BOARD - REGULAR MEETING (HYBRID)",
+    "date": "2026-12-08",
+    "start": "2026-12-08T18:00:00",
+    "end": null,
+    "location": "In Person: Select Board Chambers Via Zoom: https://needham-k12-ma-us.zoom.us/j/82601013229?pwd=OE82V1MxQnJUZHVXZjFNbWJXRFJoQT09 Webinar ID: 826 0101 3229 Passcode: 652800",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27876&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "SELECT BOARD Regular Meeting Agenda 6:00 p.m. December 8, 2026 Town Hall Select Board Chambers 1471 Highland Avenue Needham, MA 02492 & Zoom",
+    "source": "town"
+  },
+  {
+    "id": "27874",
+    "title": "MINUTEMAN SCHOOL COMMITTEE - REGULAR MEETING -ZOOM ONLY",
+    "date": "2026-12-08",
+    "start": "2026-12-08T18:30:00",
+    "end": null,
+    "location": "REMOTE PARTICIPATION MEETING VIA ZOOM MEETING ID: 880 8732 3808 PASSWORD: 293242",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27874&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "REGULAR MEETING 6:30 PM MINUTEMAN SCHOOL COMMITTEE TUESDAY, DECEMBER 8, 2026 REMOTE PARTICIPATION MEETING VIA ZOOM MEETING ID: 880 8732 3808 PASSWORD: 293242",
+    "source": "town"
+  },
+  {
+    "id": "27868",
+    "title": "BOARD OF LIBRARY TRUSTEES - HYBRID",
+    "date": "2026-12-08",
+    "start": "2026-12-08T19:00:00",
+    "end": null,
+    "location": "In Person: Library Community Room Via Zoom: https://us06web.zoom.us/j/88069882735?pwd=SyXbJrlIzC2RVARBBdh9dLaXMUSCA9.1 Webinar ID: 880 6988 2735 Passcode: 115996",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27868&month=12&year=2026&day=8&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "BOARD OF LIBRARY TRUSTEES Needham Free Public Library Agenda Tuesday, December 8, 2026 at 7:00 P.M. Library Community Room and on Zoom Join from PC, Mac, iPad, or Android: https://us06web.zoom.us/j/88069882735?pwd=SyXbJrlIzC2RVARBBdh9dLaXMUSCA9.1 Passcode:115996 Phone one-tap: +16469313860,,88069882735#,,,,*115996# US +13017158592,,88069882735#,,,,*115996# US (Washington DC) Join via audio: +1 646 931 3860 US +1 301 715 8592 US (Washington DC) +1 305 224 1968 US +1 312 626 6799 US (Chicago) +1 646 558 8656 US (New York) Webinar ID: 880 6988 2735 Passcode: 115996 International numbers available: https://us06web.zoom.us/u/kcri2qt9qz",
+    "source": "town"
+  },
+  {
+    "id": "27865",
+    "title": "WEST SUBURBAN HEALTH GROUP -Agenda and Notice of Public Hearing (Teams/Conference Call)",
+    "date": "2026-12-09",
+    "start": "2026-12-09T14:00:00",
+    "end": null,
+    "location": "Place: Teams/Conference Call Audio Connection 1-872-267-6383 Conference ID 383 313 921",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27865&month=12&year=2026&day=9&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "WEST SUBURBAN HEALTH GROUP PROPOSED AGENDA PURSUANT TO THE MASSACHUSETTS OPEN MEETING LAW, G.L. C. 30A, \u00a720(B), NOTICE IS HEREBY GIVEN OF A MEETING OF THE WEST SUBURBAN HEALTH GROUP STEERING COMMITTEE Date: December 9, 2026 Time: 2:00 PM Place: Teams/Conference Call Audio Connection 1-872-267-6383 Conference ID 383 313 921",
+    "source": "town"
+  },
+  {
+    "id": "27875",
+    "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
+    "date": "2026-12-09",
+    "start": "2026-12-09T18:30:00",
+    "end": null,
+    "location": "https://needham-k12-ma-us.zoom.us/j/87147308481?pwd=dzECRK3TVWTbrdOybcQhpxLOOD4Njh.1 Meeting ID: 871 4730 8481 Passcode: 499075",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27875&month=12&year=2026&day=9&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27873",
+    "title": "Finance Committee - Meeting Agenda (Hybrid)",
+    "date": "2026-12-09",
+    "start": "2026-12-09T19:00:00",
+    "end": null,
+    "location": "In Person: Great Plain Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/89435723998",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27873&month=12&year=2026&day=9&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Town of Needham Finance Committee - Meeting Agenda Wednesday, December 9, 2026 at 7:00pm Needham Town Hall \u2013 Great Plain Room and on Zoom To listen and view this meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: https://needham-k12-ma-us.zoom.us/j/89435723998",
+    "source": "town"
+  },
+  {
+    "id": "27879",
+    "title": "Transportation Safety Committee",
+    "date": "2026-12-09",
+    "start": "2026-12-09T19:00:00",
+    "end": null,
+    "location": "Also Livestreamed on Zoom Meeting ID: 830 8950 8662 To join the meeting, click this link: https://needham-k12-ma-us.zoom.us/j/83089508662",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27879&month=12&year=2026&day=9&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27869",
+    "title": "Trustees of Memorial Park",
+    "date": "2026-12-09",
+    "start": "2026-12-09T19:00:00",
+    "end": null,
+    "location": "Rosemary Park Field House",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27869&month=12&year=2026&day=9&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Trustees of Memorial Park Agenda for Wednesday, December 9, 2026, at 7:00 pm Memorial Park Field House, 92 Rosemary Street, Needham, MA Chair John Gallelo Vice-Chair Bill Dermody Member Matt Ching Member Mike Fraini Member Jason Kravetz SB Liaison Kevin Keane P&R Liaison Stacey Mulroy 1. Open Forum \u2013 Public Comment 2. Discussion Items a. Joint Light Policy 3. Any other issues not reasonably anticipated by the Chair within 48 hours 4. Adjournment of Meeting",
+    "source": "town"
+  },
+  {
+    "id": "27863",
+    "title": "Substance Prevention Alliance of Needham (SPAN) Winter Meeting",
+    "date": "2026-12-10",
+    "start": "2026-12-10T08:30:00",
+    "end": "2026-12-10T09:45:00",
+    "location": "Multi-Purpose Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27863&month=12&year=2026&day=10&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Substance Prevention Alliance of Needham (SPAN) Winter Meeting Tuesday, December 10, 2026 8:30 am \u2013 9:45 am In person Rosemary Recreation Complex 178 Rosemary Street, Multi-Purpose Room Needham, MA",
+    "source": "town"
   },
   {
     "id": "fine-motor-skills-6",
@@ -321,6 +811,90 @@
     ],
     "description": "Unstructured, free play time for elementary aged children with the Library's large Lego supply.\r\nDrop-in for children in Kindergarten through fifth grade.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27872",
+    "title": "HOUSING AUTHORITY  BOARD OF COMMISSIONERS -SPECIAL MEETING (Hybrid)",
+    "date": "2026-12-10",
+    "start": "2026-12-10T17:00:00",
+    "end": null,
+    "location": "In Person: Linden/Chambers Community Room Via Zoom: Zoom Meeting ID: 895 6859 8403",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27872&month=12&year=2026&day=10&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "NEEDHAM HOUSING AUTHORITY BOARD OF COMMISSIONERS SPECIAL MEETING THURSDAY, DECEMBER 10, 2026, 5:00 PM ---AGENDA--- NOTE: THIS WILL BE A \u201cHYBRID\u201d MEETING ATTEND IN PERSON: Linden/Chambers Community Room 5 Chambers Street Needham, MA 02492 THE PUBLIC MAY ATTEND IN PERSON OR ON A VIRTUAL BASIS: Please use your browser and go to Zoom.us and join the meeting at: Zoom Meeting ID: 895 6859 8403",
+    "source": "town"
+  },
+  {
+    "id": "27880",
+    "title": "Needham Community Revitalization Trust Fund Committee",
+    "date": "2026-12-10",
+    "start": "2026-12-10T17:00:00",
+    "end": null,
+    "location": "Zoom at: https://needham-k12-ma-us.zoom.us/j/83382926601?pwd=QPr666PX13uTJpMvCTMwTgBF6rtCzJ.1 Passcode: 156202",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27880&month=12&year=2026&day=10&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27854",
+    "title": "Technology Advisory Board Posting and Agenda - Hybrid",
+    "date": "2026-12-10",
+    "start": "2026-12-10T18:00:00",
+    "end": null,
+    "location": "In Person: Great Plain Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/83346377424?pwd=tNOWL4k8Zf5mNRT1Uf6PvZyvTf6wng.1",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27854&month=12&year=2026&day=10&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Town of Needham Technology Advisory Board Posting and Agenda Thursday, December 10, 2026 at 6:00 PM Great Plain Room, Town Hall and ZOOM To listen and view this hybrid meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: https://needham-k12-ma-us.zoom.us/j/83346377424?pwd=tNOWL4k8Zf5mNRT1Uf6PvZyvTf6wng.1 Agenda 1) Approve Minutes of Prior Meetings 2) Information Technology Policy and Procedure Review Update 3) CTO Town of Needham / Needham Public Schools a. Operating Budget Plan 4) Pollard School Building Committee Follow Up. 5) Adjourn",
+    "source": "town"
+  },
+  {
+    "id": "27878",
+    "title": "SELECT BOARD & ZONING BOARD OF APPEALS APPOINTMENT SUBCOMMITTEE (ZOOM)",
+    "date": "2026-12-10",
+    "start": "2026-12-10T20:00:00",
+    "end": null,
+    "location": "Link: https://needham-k12-ma-us.zoom.us/j/82601013229?pwd=OE82V1MxQnJUZHVXZjFNbWJXRFJoQT09 Webinar ID: 826 0101 3229 Passcode: 652800",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27878&month=12&year=2026&day=10&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "SELECT BOARD & ZONING BOARD OF APPEALS APPOINTMENT SUBCOMMITTEE Meeting Agenda 8:00 p.m. December 10, 2026 Zoom",
+    "source": "town"
+  },
+  {
+    "id": "27864",
+    "title": "NEWMAN SCHOOL COUNCIL ADVISORY AGENDA",
+    "date": "2026-12-11",
+    "start": "2026-12-11T07:45:00",
+    "end": null,
+    "location": "Newman Conference Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27864&month=12&year=2026&day=11&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "NEWMAN SCHOOL COUNCIL ADVISORY AGENDA Newman Elementary School 1155 Central Avenue Meeting Date: Friday, December 11, 2026 Time: 7:45 am Location: Newman Conference Room Topics: Updates on Newman School Improvement Plan",
+    "source": "town"
+  },
+  {
+    "id": "27884",
+    "title": "Council of Economic Advisors",
+    "date": "2026-12-11",
+    "start": "2026-12-11T08:00:00",
+    "end": null,
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27884&month=12&year=2026&day=11&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "creative-dance-with-needham-dance-theatre-18",
@@ -379,6 +953,48 @@
     "source": "library"
   },
   {
+    "id": "27820",
+    "title": "(LG) Needham Community Council Annual Appeal Information",
+    "date": "2026-12-13",
+    "start": null,
+    "end": null,
+    "location": "Large sign facing the Public Library",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27820&month=12&year=2026&day=13&calType=0",
+    "tags": [
+      "memorial-park-trustees-sign-board"
+    ],
+    "description": "Needham Community Council promoting their Annual Appeal Information",
+    "source": "town"
+  },
+  {
+    "id": "27844",
+    "title": "Red Cross Blood Drive",
+    "date": "2026-12-13",
+    "start": "2026-12-13T08:00:00",
+    "end": "2026-12-13T14:00:00",
+    "location": "Temple Beth Shalom",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27844&month=12&year=2026&day=13&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27786",
+    "title": "Holiday House Tour",
+    "date": "2026-12-13",
+    "start": "2026-12-13T12:00:00",
+    "end": "2026-12-13T16:00:00",
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27786&month=12&year=2026&day=13&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "preschool-palooza-289",
     "title": "Preschool Palooza",
     "date": "2026-12-14",
@@ -435,6 +1051,76 @@
     "source": "library"
   },
   {
+    "id": "27881",
+    "title": "Town-Financed Community Housing Oversight Committee",
+    "date": "2026-12-14",
+    "start": "2026-12-14T18:00:00",
+    "end": null,
+    "location": "https://needham-k12-ma-us.zoom.us/j/88986331098 One tap mobile: +13052241968,,88986331098# US Or Telephone: +1 646 876 9923 Webinar ID: 889 8633 1098",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27881&month=12&year=2026&day=14&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27892",
+    "title": "Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit -ZOOM",
+    "date": "2026-12-14",
+    "start": "2026-12-14T18:30:00",
+    "end": null,
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27892&month=12&year=2026&day=14&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Needham Council for Arts and Culture Subcommittee for the \u201cCreative Conversations\u201d Summit Meeting Agenda Monday, 12.14.26, 6:30 PM Location: Zoom/Remote Topic: Needham Council for Arts & Culture Subcommittee Join from PC, Mac, iPad, or Android: https://needham-k12-ma-us.zoom.us/j/87147308481?pwd=dzECRK3TVWTbrdOybcQhpxLOOD4Njh.1 Passcode: 499075",
+    "source": "town"
+  },
+  {
+    "id": "27887",
+    "title": "Needham Historical Commission",
+    "date": "2026-12-14",
+    "start": "2026-12-14T19:00:00",
+    "end": null,
+    "location": "Zoom: Link:https://needham-k12-ma-us.zoom.us/j/86862648747?pwd=yzlLFCcniqsHxCRjj8gKXCwWxAo65N.1 Webinar ID: 868 6264 8747 Passcode: 742909",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27887&month=12&year=2026&day=14&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27886",
+    "title": "PARK AND RECREATION COMMISSION - HYBRID",
+    "date": "2026-12-14",
+    "start": "2026-12-14T19:00:00",
+    "end": null,
+    "location": "In Person: Rosemary Recreation Complex Via Zoom: https://needham-k12-ma-us.zoom.us/j/85196491907?pwd=mjdZallJoV6FJnOos6bPb9Uf8s4aMw.1 Webinar ID: 851 9649 1907 Passcode: 503558",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27886&month=12&year=2026&day=14&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "PARK AND RECREATION COMMISSION TOWN OF NEEDHAM, MASSACHUSETTS MEETING AGENDA Monday, December 14, 2026 @ 7:00 pm LOCATION: HYBRID: Rosemary Recreation Complex, 178 Rosemary Street, Needham, MA and https://needham-k12-ma-us.zoom.us/j/85196491907?pwd=mjdZallJoV6FJnOos6bPb9Uf8s4aMw.1 Webinar ID: 851 9649 1907 Passcode: 503558",
+    "source": "town"
+  },
+  {
+    "id": "27889",
+    "title": "Charles River Health District Shared Services Arrangement -Hybrid",
+    "date": "2026-12-15",
+    "start": "2026-12-15T09:00:00",
+    "end": null,
+    "location": "In Person: ROSEMARY RECREATION COMPLEX Via Zoom: https://needham-k12-ma-us.zoom.us/j/86839394643?pwd=KAEQcTrIKAWZNYzMzwhO4XUWlm6rlb.1 Meeting ID: 868 3939 4643 Passcode: 727229",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27889&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Charles River Health District Shared Services Arrangement Towns of Dover, Medfield, Needham, Sherborn VIA ZOOM OR IN PERSON AT ROSEMARY RECREATION COMPLEX 178 ROSEMARY STREET, NEEDHAM MA Tuesday, December 15, 2026 9:00 AM Join Zoom Meeting https://needham-k12-ma-us.zoom.us/j/86839394643?pwd=KAEQcTrIKAWZNYzMzwhO4XUWlm6rlb.1 Meeting ID: 868 3939 4643 Passcode: 727229",
+    "source": "town"
+  },
+  {
     "id": "budding-bookworms-161",
     "title": "Budding Bookworms",
     "date": "2026-12-15",
@@ -477,6 +1163,118 @@
     "source": "library"
   },
   {
+    "id": "27870",
+    "title": "Future School Needs Committee Virtual Meeting",
+    "date": "2026-12-15",
+    "start": "2026-12-15T17:00:00",
+    "end": null,
+    "location": "https://needham-k12-ma-us.zoom.us/j/81771355010",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27870&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Future School Needs Committee Virtual Meeting December 15, 2026 at 5 p.m. Join Zoom Webinar https://needham-k12-ma-us.zoom.us/j/81771355010 1. Review and discussion of the FY28-42 school enrollment forecast 2. Adjourn POSTED 12/3/2026 @ 9:55AM by KTP",
+    "source": "town"
+  },
+  {
+    "id": "27900",
+    "title": "Needham School Committee Hybrid Meeting",
+    "date": "2026-12-15",
+    "start": "2026-12-15T18:30:00",
+    "end": null,
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27900&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27894",
+    "title": "Needham Council for Arts and Culture",
+    "date": "2026-12-15",
+    "start": "2026-12-15T19:00:00",
+    "end": null,
+    "location": "Zoom https://needham-k12-ma-us.zoom.us/j/87147308481?pwd=dzECRK3TVWTbrdOybcQhpxLOOD4Njh.1 Webinar ID: 871 4730 8481 Passcode: 499075",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27894&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27890",
+    "title": "PLANNING BOARD - HYBRID",
+    "date": "2026-12-15",
+    "start": "2026-12-15T19:00:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: Meeting ID: 880 4672 5264",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27890&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "NEEDHAM PLANNING BOARD Tuesday, December 15, 2026 7:00 p.m. Charles River Room Public Services Administration Building 500 Dedham Avenue, Needham, MA AND Virtual Meeting using Zoom Meeting ID: 880 4672 5264",
+    "source": "town"
+  },
+  {
+    "id": "27837",
+    "title": "Planning Board - LEGAL NOTICE",
+    "date": "2026-12-15",
+    "start": "2026-12-15T19:00:00",
+    "end": null,
+    "location": "In Person: Charles River Room",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27837&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27899",
+    "title": "Second REVISED Agenda for Board of Health meeting",
+    "date": "2026-12-15",
+    "start": "2026-12-15T19:00:00",
+    "end": "2026-12-15T21:00:00",
+    "location": "https://bit.ly/NeedhamBOH12152026 Webinar ID: 853 1330 2238 Passcode: 706700",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27899&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27888",
+    "title": "SELECT BOARD & ZONING BOARD OF APPEALS APPOINTMENT SUBCOMMITTEE",
+    "date": "2026-12-15",
+    "start": "2026-12-15T20:00:00",
+    "end": null,
+    "location": "Link: https://needham-k12-ma-us.zoom.us/j/82601013229?pwd=OE82V1MxQnJUZHVXZjFNbWJXRFJoQT09 Webinar ID: 826 0101 3229 Passcode: 652800",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27888&month=12&year=2026&day=15&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27903",
+    "title": "CONTRIBUTORY RETIREMENT SYSTEM - Hybrid",
+    "date": "2026-12-16",
+    "start": "2026-12-16T09:30:00",
+    "end": null,
+    "location": "In Person: Great Plain Room(Ground Floor) Via Zoom: https://needham-k12-ma-us.zoom.us/j/87273742840Webinar ID: 858 9986 3026",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27903&month=12&year=2026&day=16&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "TOWN OF NEEDHAM CONTRIBUTORY RETIREMENT SYSTEM 1471 HIGHLAND AVENUE NEEDHAM, MASSACHUSETTS 02492-2605 December 2026 RETIREMENT BOARD MEETING December 16, 2026, | 9:30 A.M. | Great Plain Room (Ground Floor) https://needham-k12-ma-us.zoom.us/j/87273742840Webinar ID: 858 9986 3026",
+    "source": "town"
+  },
+  {
     "id": "terrific-toddlers-113",
     "title": "Terrific Toddlers",
     "date": "2026-12-16",
@@ -491,6 +1289,34 @@
     "source": "library"
   },
   {
+    "id": "27896",
+    "title": "Finance Committee - Meeting",
+    "date": "2026-12-16",
+    "start": "2026-12-16T17:30:00",
+    "end": null,
+    "location": null,
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27896&month=12&year=2026&day=16&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27871",
+    "title": "School Committee and Finance Committee FY28 Budget Workshop",
+    "date": "2026-12-16",
+    "start": "2026-12-16T17:30:00",
+    "end": null,
+    "location": "Room 302",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27871&month=12&year=2026&day=16&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Needham School Committee and Finance Committee FY28 Budget Workshop December 16, 2026 at 5:30 p.m. Emery Grover School Administration and Operations Building 1330 Highland Avenue Room 302 Needham, MA 02492 AGENDA The Needham School Committee and Finance Committee will review the Superintendent\u2019s preliminary FY28 school operating budget request. POSTED 12/3/2026 @ 1:12PM by KTP",
+    "source": "town"
+  },
+  {
     "id": "teen-room-yarn-club-8",
     "title": "Teen Room Yarn Club",
     "date": "2026-12-16",
@@ -503,6 +1329,34 @@
     ],
     "description": "Welcome to the brand new Teen Room Yarn Club!We'll be meeting 1 Wednesday evening a month - sometimes the 2nd Wednesday, sometimes the 3rd, it'll depend on the month (never hurts to switch things up sometimes)This is a drop-in stitching group for those in Grades 7 - 12Bring a project or come learn how to knit, crochet, loom knit, or just have fun and be creative with yarn.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27883",
+    "title": "COMMUNITY PRESERVATION COMMITTEE - Hybrid",
+    "date": "2026-12-16",
+    "start": "2026-12-16T19:00:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/86127719112?pwd=wgOktXajt17bvJE9vHolUGCNMVZgEw.1 Webinar ID: 861 2771 9112",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27883&month=12&year=2026&day=16&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "COMMUNITY PRESERVATION COMMITTEE TOWN OF NEEDHAM, MASSACHUSETTS WEDNESDAY, DECEMBER 16, 2026 at 7:00 P.M. THE COMMUNITY PRESERVATION COMMITTEE WILL HOLD A HYBRID MEETING. THE PUBLIC MAY ATTEND IN-PERSON OR VIA ZOOM. ATTEND IN-PERSON: Charles River Room, Public Services Administration Building, 500 Dedham, Avenue, Needham ATTEND VIRTUALLY: https://needham-k12-ma-us.zoom.us/j/86127719112?pwd=wgOktXajt17bvJE9vHolUGCNMVZgEw.1 Webinar ID: 861 2771 9112 NOTE THAT THIS MEETING WILL BE VIDEO RECORDED",
+    "source": "town"
+  },
+  {
+    "id": "27895",
+    "title": "Finance Committee Meeting",
+    "date": "2026-12-16",
+    "start": "2026-12-16T19:15:00",
+    "end": null,
+    "location": "Zoom: https://needham-k12-ma-us.zoom.us/j/89435723998 Webinar ID: 89435723998",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27895&month=12&year=2026&day=16&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "hugh-hanley-circle-of-songs-4",
@@ -561,6 +1415,90 @@
     "source": "library"
   },
   {
+    "id": "27904",
+    "title": "REVISED NEEDHAM HOUSING AUTHORITY Board of Commissioners Monthly Meeting & High Rock Homes LLC Meeting",
+    "date": "2026-12-17",
+    "start": "2026-12-17T17:00:00",
+    "end": null,
+    "location": "Zoom Meeting ID: 883 0616 0276",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27904&month=12&year=2026&day=17&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27898",
+    "title": "The Needham Council on Aging Board of Director\u2019s Meeting",
+    "date": "2026-12-17",
+    "start": "2026-12-17T17:00:00",
+    "end": null,
+    "location": "Join via Zoom at: https://needham-k12-ma-us.zoom.us/j/81137373543?pwd=qfb75K2hZri7SJgIQwHjTfu78J2q41.1",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27898&month=12&year=2026&day=17&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27906",
+    "title": "CONSERVATION COMMISSION",
+    "date": "2026-12-17",
+    "start": "2026-12-17T19:00:00",
+    "end": null,
+    "location": "meeting ID: 856 7743 6569 or you can use the link https://needham-k12-ma-us.zoom.us/j/85677436569",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27906&month=12&year=2026&day=17&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27901",
+    "title": "NEEDHAM HUMAN RIGHTS COMMITTEE- HYBRID",
+    "date": "2026-12-17",
+    "start": "2026-12-17T19:00:00",
+    "end": "2026-12-17T20:30:00",
+    "location": "In Person: Great Plain Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/89311262574?pwd=7mwa3TQaKEtocy5oYhCAIRgWbVq9rh.1 Meeting ID: 893 1126 2574 Passcode: 701917",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27901&month=12&year=2026&day=17&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "NEEDHAM HUMAN RIGHTS COMMITTEE NHRC Agenda December 17, 2026 Needham Town Hall: Hybrid - Zoom & Great Plain Room 7:00pm - 8:30pm Public Zoom Meeting: https://needham-k12-ma-us.zoom.us/j/89311262574?pwd=7mwa3TQaKEtocy5oYhCAIRgWbVq9rh.1 Meeting ID: 893 1126 2574 Passcode: 701917",
+    "source": "town"
+  },
+  {
+    "id": "27891",
+    "title": "ZONING BOARD OF APPEALS",
+    "date": "2026-12-17",
+    "start": "2026-12-17T19:30:00",
+    "end": null,
+    "location": "Meeting ID: 889-3293-2589 To join the meeting click this link: https://needham-k12-ma-us.zoom.us/j/88932932589",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27891&month=12&year=2026&day=17&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27897",
+    "title": "WEST SUBURBAN HEALTH GROUP",
+    "date": "2026-12-18",
+    "start": "2026-12-18T09:00:00",
+    "end": null,
+    "location": "Date: December 18, 2026 Time: 9:00 AM Place: Teams/Conference Call Audio Connection 1-872-267-6383 Conference ID 881 313 333",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27897&month=12&year=2026&day=18&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "music-at-the-blissful-42",
     "title": "Music at the Blissful",
     "date": "2026-12-18",
@@ -573,6 +1511,20 @@
     ],
     "description": "Join 2026 Boston Parent Family Favorite Evan Haller for a music class designed to promote physical, social, and language development and spatial awareness. For ages 0 to 3. https://www. musicattheblissful. com/",
     "source": "library"
+  },
+  {
+    "id": "27893",
+    "title": "National Wreaths Across America Day Ceremony",
+    "date": "2026-12-19",
+    "start": "2026-12-19T12:00:00",
+    "end": null,
+    "location": "Needham Cemetery",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27893&month=12&year=2026&day=19&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   },
   {
     "id": "drop-in-doodle-club-for-teens-grades-7-12-4",
@@ -715,6 +1667,20 @@
     "source": "library"
   },
   {
+    "id": "27907",
+    "title": "REVISED - SELECT BOARD - REGULAR MEETING (HYBRID)",
+    "date": "2026-12-22",
+    "start": "2026-12-22T18:00:00",
+    "end": null,
+    "location": "In Person: Select Board Chambers Via Zoom: https://needham-k12-ma-us.zoom.us/j/82601013229?pwd=OE82V1MxQnJUZHVXZjFNbWJXRFJoQT09 Webinar ID: 826 0101 3229 Passcode: 652800",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27907&month=12&year=2026&day=22&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "SELECT BOARD Regular Meeting Agenda 6:00 p.m. December 22, 2026 Town Hall Select Board Chambers 1471 Highland Avenue Needham, MA 02492 & Zoom",
+    "source": "town"
+  },
+  {
     "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-23",
     "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
     "date": "2026-12-23",
@@ -741,6 +1707,20 @@
     ],
     "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
     "source": "library"
+  },
+  {
+    "id": "27909",
+    "title": "Council of Economic Advisors Subcommittee on Commercial Use Definitions- REMOTE",
+    "date": "2026-12-23",
+    "start": "2026-12-23T10:00:00",
+    "end": null,
+    "location": "Zoom Link: https://needham-k12-ma-us.zoom.us/j/82594537810 Webinar ID: 825 9453 7810",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27909&month=12&year=2026&day=23&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Council of Economic Advisors Subcommittee on Commercial Use Definitions Wednesday, December 23, 2026 10:00 a.m. Remote only meeting via Zoom webinar Zoom Link: https://needham-k12-ma-us.zoom.us/j/82594537810 Webinar ID: 825 9453 7810",
+    "source": "town"
   },
   {
     "id": "read-to-rocket-the-police-dog-112",
@@ -855,8 +1835,22 @@
     "source": "library"
   },
   {
+    "id": "27911",
+    "title": "PARK AND RECREATION COMMISSION - VIRTUAL ONLY",
+    "date": "2026-12-28",
+    "start": "2026-12-28T19:00:00",
+    "end": null,
+    "location": "https://needham-k12-ma-us.zoom.us/j/85461768447?pwd=84RvUazaPci57GQuoLwVx9SHvFnfpi.1 Meeting ID: 854 6176 8447 Passcode: 800140",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27911&month=12&year=2026&day=28&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "PARK AND RECREATION COMMISSION TOWN OF NEEDHAM, MASSACHUSETTS MEETING AGENDA Monday, December 28, 2026 @ 7:00 pm LOCATION: VIRTUAL ONLY at https://needham-k12-ma-us.zoom.us/j/85461768447?pwd=84RvUazaPci57GQuoLwVx9SHvFnfpi.1 Meeting ID: 854 6176 8447 Passcode: 800140",
+    "source": "town"
+  },
+  {
     "id": "budding-bookworms-163",
-    "title": "Budding Bookworms",
+    "title": "CANCELED - Budding Bookworms",
     "date": "2026-12-29",
     "start": "2026-12-29T10:00:00",
     "end": "2026-12-29T10:30:00",
@@ -867,6 +1861,20 @@
     ],
     "description": "A Storytime just for baby from newborn to not-yet walking and their caregivers. \u00a0 Rhymes, stories, fingerplays, and bounces in the Storytime room. \u00a0 Size is limited, registration required.",
     "source": "library"
+  },
+  {
+    "id": "27913",
+    "title": "PERMANENT PUBLIC BUILDING COMMITTEE APPOINTING AUTHORITY - ZOOM",
+    "date": "2026-12-29",
+    "start": "2026-12-29T10:30:00",
+    "end": null,
+    "location": "Via Zoom: https://needham-k12-ma-us.zoom.us/j/81281981988?pwd=abGGrg7pULwDUfPIYwSrgIHKHCKwCl.1 Webinar ID: 812 8198 1988 Passcode: 706311",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27913&month=12&year=2026&day=29&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "PERMANENT PUBLIC BUILDING COMMITTEE APPOINTING AUTHORITY AGENDA 10:30 a.m. December 29, 2026 Virtual Meeting To listen and view this virtual meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: Link: https://needham-k12-ma-us.zoom.us/j/81281981988?pwd=abGGrg7pULwDUfPIYwSrgIHKHCKwCl.1 Webinar ID: 812 8198 1988 Passcode: 706311 \u2018One-Tap Mobile: +16468769923,,83976555740#,,,,*355395#",
+    "source": "town"
   },
   {
     "id": "teen-movie-afternoon-in-the-teen-room-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
@@ -897,6 +1905,20 @@
     "source": "library"
   },
   {
+    "id": "27882",
+    "title": "Red Cross Blood Drive",
+    "date": "2026-12-30",
+    "start": "2026-12-30T09:00:00",
+    "end": "2026-12-30T14:00:00",
+    "location": "Town Hall",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27882&month=12&year=2026&day=30&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "terrific-toddlers-115",
     "title": "Terrific Toddlers",
     "date": "2026-12-30",
@@ -923,5 +1945,19 @@
     ],
     "description": "Unstructured, free play time for elementary aged children with the Library's large Lego supply.\r\nDrop-in for children in Kindergarten through fifth grade.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27856",
+    "title": "First Night | Needham Concert Society",
+    "date": "2026-12-31",
+    "start": "2026-12-31T19:00:00",
+    "end": "2026-12-31T21:30:00",
+    "location": "Carter Memorial United Methodist Church",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27856&month=12&year=2026&day=31&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   }
 ]
