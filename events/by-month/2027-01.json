@@ -1,5 +1,19 @@
 [
   {
+    "id": "27918",
+    "title": "New Year\u2019s Day 5K",
+    "date": "2027-01-01",
+    "start": "2027-01-01T11:00:00",
+    "end": null,
+    "location": "Charles River YMCA",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27918&month=1&year=2027&day=1&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "preschool-palooza-291",
     "title": "Preschool Palooza",
     "date": "2027-01-04",
@@ -674,7 +688,7 @@
   },
   {
     "id": "27915",
-    "title": "Planning Board - Legal Notice",
+    "title": "Planning Board - Legal Notice of Hearing",
     "date": "2027-01-19",
     "start": "2027-01-19T19:00:00",
     "end": null,
@@ -1009,6 +1023,48 @@
     "source": "library"
   },
   {
+    "id": "27919",
+    "title": "ZONING BOARD OF APPEALS - NOTICE OF PUBLIC HEARING (HYBRID)",
+    "date": "2027-01-27",
+    "start": "2027-01-27T19:30:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/88932932589",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27919&month=1&year=2027&day=27&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27920",
+    "title": "ZONING BOARD OF APPEALS - NOTICE OF PUBLIC HEARING (Hybrid)",
+    "date": "2027-01-27",
+    "start": "2027-01-27T19:30:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/88932932589",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27920&month=1&year=2027&day=27&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27921",
+    "title": "ZONING BOARD OF APPEALS - NOTICE OF PUBLIC HEARING (Hybrid)",
+    "date": "2027-01-27",
+    "start": "2027-01-27T19:30:00",
+    "end": null,
+    "location": "In Person: Charles River Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/88932932589",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27921&month=1&year=2027&day=27&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": null,
+    "source": "town"
+  },
+  {
     "id": "teen-room-gaming-afternoon-10",
     "title": "Teen Room Gaming Afternoon",
     "date": "2027-01-28",
@@ -1035,5 +1091,19 @@
     ],
     "description": "Unstructured, free play time for elementary aged children with the Library's large Lego supply.\r\nDrop-in for children in Kindergarten through fifth grade.\u2026",
     "source": "library"
+  },
+  {
+    "id": "27916",
+    "title": "Blooming Art",
+    "date": "2027-01-31",
+    "start": "2027-01-31T13:00:00",
+    "end": "2027-01-31T15:00:00",
+    "location": "Volante Farms",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27916&month=1&year=2027&day=31&calType=0",
+    "tags": [
+      "community-events"
+    ],
+    "description": null,
+    "source": "town"
   }
 ]

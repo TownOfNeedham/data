@@ -162,8 +162,8 @@ def fetch_month(session, year, month):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--months", type=int, default=3, help="number of months to fetch, starting this month")
-    parser.add_argument("--start", help="first month to fetch, as YYYY-MM (default: current month)")
+    parser.add_argument("--months", type=int, default=8, help="number of months to fetch (default: 1 month behind through 6 months ahead)")
+    parser.add_argument("--start", help="first month to fetch, as YYYY-MM (default: 1 month before the current month)")
     parser.add_argument("--out", default="staging/needham_library_events.jsonl")
     parser.add_argument("--delay", type=float, default=20.0, help="seconds between requests (site's robots.txt asks for 20)")
     args = parser.parse_args()
@@ -172,7 +172,7 @@ def main():
         start_year, start_month = (int(p) for p in args.start.split("-"))
     else:
         today = date.today()
-        start_year, start_month = today.year, today.month
+        start_year, start_month = add_months(today.year, today.month, -1)
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
