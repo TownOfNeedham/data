@@ -21,9 +21,14 @@ parcels, so a shard entry exists — and the standalone detail page has
 something to show — even before scripts/fetch_parcel_details.py reaches
 that parcel.
 
-Output: parcel-details/by-map-no/<map_no>.json, each a JSON
-object of {parcel_id: {"gis": <geojson properties>, "assessor": <jsonl
-record, or null if not yet fetched>}}.
+Output:
+- parcels/by-map-no/<map_no>.json, each a JSON object of
+  {parcel_id: {"gis": <geojson properties>, "assessor": <jsonl record, or
+  null if not yet fetched>}}.
+- parcels/needham_parcels.geojson, a copy of --parcels-file with OWNER1
+  anonymized the same way, in place of the manual "anonymize OWNER1"
+  step map-parcels.js's fetch of that file used to depend on (see
+  website repo's docs/gis-data.md) — this script is now that step.
 
 Owner/grantor/grantee names (GIS OWNER1; profile Owner/Co-Owner; sales
 Grantee/Grantor; owner_history Owner/Co-Owner/Sale Care Of) are replaced
@@ -108,7 +113,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--parcels-file", default="staging/needham_parcels.geojson")
     parser.add_argument("--in", dest="in_path", default="staging/needham_parcel_details.jsonl")
-    parser.add_argument("--out-dir", default="parcel-details/by-map-no")
+    parser.add_argument("--out-dir", default="parcels/by-map-no")
+    parser.add_argument("--geojson-out", default="parcels/needham_parcels.geojson")
     args = parser.parse_args()
 
     assessor_records = load_assessor_records(args.in_path)
@@ -117,6 +123,7 @@ def main():
         parcels_geojson = json.load(f)
 
     shards = defaultdict(dict)
+    anon_features = []
     for feature in parcels_geojson["features"]:
         parcel_id = feature["properties"].get("MAP_PAR_ID")
         if not parcel_id:
@@ -127,6 +134,7 @@ def main():
             "gis": gis,
             "assessor": anonymize_assessor(assessor_records.get(parcel_id)),
         }
+        anon_features.append({**feature, "properties": gis})
 
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -137,8 +145,14 @@ def main():
         with open(out_dir / f"{key}.json", "w") as f:
             json.dump(records, f, separators=(",", ":"))
 
+    geojson_out = Path(args.geojson_out)
+    geojson_out.parent.mkdir(parents=True, exist_ok=True)
+    with open(geojson_out, "w") as f:
+        json.dump({**parcels_geojson, "features": anon_features}, f, separators=(",", ":"))
+
     total_parcels = sum(len(r) for r in shards.values())
-    print(f"Wrote {len(shards)} shards ({total_parcels} parcels, {len(assessor_records)} with assessor detail) to {out_dir}", file=sys.stderr)
+    print(f"Wrote {len(shards)} shards ({total_parcels} parcels, {len(assessor_records)} with assessor detail) to {out_dir}, "
+          f"and {len(anon_features)} anonymized features to {geojson_out}", file=sys.stderr)
 
 
 if __name__ == "__main__":
