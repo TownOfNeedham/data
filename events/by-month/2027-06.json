@@ -1,5 +1,47 @@
 [
   {
+    "id": "84892439",
+    "title": "Pollard Band Concert",
+    "date": "2027-06-01",
+    "start": "2027-06-01T19:00:00",
+    "end": "2027-06-01T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470255",
+    "title": "PreK-6 Early Release",
+    "date": "2027-06-02",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892457",
+    "title": "Sunita Willams Instrumental Concert (Students)",
+    "date": "2027-06-02",
+    "start": "2027-06-02T08:45:00",
+    "end": "2027-06-02T09:45:00",
+    "location": "Sunita L. Williams Elementary School, 585 Central Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-92",
     "title": "Make Music with Stacey Peasley",
     "date": "2027-06-02",
@@ -12,6 +54,132 @@
     ],
     "description": "Sing and dance with preschool pop star Stacey Peasley. For ages 2 to 6. https://staceypeasley. com/",
     "source": "library"
+  },
+  {
+    "id": "84892471",
+    "title": "Mitchell Chorus Concert (Students)",
+    "date": "2027-06-02",
+    "start": "2027-06-02T11:30:00",
+    "end": "2027-06-02T12:30:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892447",
+    "title": "Sunita Willams Instrumental Concert (Students)",
+    "date": "2027-06-02",
+    "start": "2027-06-02T18:30:00",
+    "end": "2027-06-02T19:30:00",
+    "location": "Sunita L. Williams Elementary School, 585 Central Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892437",
+    "title": "Pollard Band Concert (Part 2)",
+    "date": "2027-06-02",
+    "start": "2027-06-02T19:00:00",
+    "end": "2027-06-02T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "85063807",
+    "title": "Middle School Strings Concert",
+    "date": "2027-06-03",
+    "start": "2027-06-03T19:00:00",
+    "end": "2027-06-03T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893288",
+    "title": "Pollard Music Trip Great East Music Festival",
+    "date": "2027-06-04",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892441",
+    "title": "Mitchell Grade 4 Chorus Concert (Families)",
+    "date": "2027-06-04",
+    "start": "2027-06-04T08:45:00",
+    "end": "2027-06-04T09:45:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470283",
+    "title": "Graduation NHS Class of '27",
+    "date": "2027-06-06",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892483",
+    "title": "NHS Band and Chorus Perform at NHS Graduation",
+    "date": "2027-06-06",
+    "start": "2027-06-06T17:00:00",
+    "end": "2027-06-06T18:00:00",
+    "location": "NHS Field",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893280",
+    "title": "Newman Instrumental Concert (Students)",
+    "date": "2027-06-07",
+    "start": "2027-06-07T09:15:00",
+    "end": "2027-06-07T10:15:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "preschool-palooza-313",
@@ -28,6 +196,76 @@
     "source": "library"
   },
   {
+    "id": "84893282",
+    "title": "Newman Instrumental Concert (Families)",
+    "date": "2027-06-07",
+    "start": "2027-06-07T18:30:00",
+    "end": "2027-06-07T19:30:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893298",
+    "title": "Broadmeadow Instrumental and 4th Grade Chorus Concert (Students)",
+    "date": "2027-06-08",
+    "start": "2027-06-08T08:45:00",
+    "end": "2027-06-08T09:45:00",
+    "location": "Broadmeadow Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893284",
+    "title": "Broadmeadow Instrumental and 4th Grade Chorus Concert (Families)",
+    "date": "2027-06-09",
+    "start": "2027-06-09T08:45:00",
+    "end": "2027-06-09T09:45:00",
+    "location": "Broadmeadow Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893292",
+    "title": "Pollard Chorus Concert",
+    "date": "2027-06-09",
+    "start": "2027-06-09T19:00:00",
+    "end": "2027-06-09T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84893296",
+    "title": "Mitchell Instrumental Concert (Students)",
+    "date": "2027-06-10",
+    "start": "2027-06-10T08:45:00",
+    "end": "2027-06-10T09:45:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "yoga-with-little-beats-6",
     "title": "Yoga with Little Beats",
     "date": "2027-06-10",
@@ -40,6 +278,20 @@
     ],
     "description": "Yoga with Little Beats! For ages 2 to 5. https://www. littlebeatstda. com/",
     "source": "library"
+  },
+  {
+    "id": "84893276",
+    "title": "Mitchell Instrumental Concert (Families)",
+    "date": "2027-06-10",
+    "start": "2027-06-10T18:30:00",
+    "end": "2027-06-10T19:30:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "creative-dance-with-needham-dance-theatre-24",
@@ -84,6 +336,20 @@
     "source": "library"
   },
   {
+    "id": "84893290",
+    "title": "Eliot Instrumental and 4th Grade Chorus Concert (Students)",
+    "date": "2027-06-14",
+    "start": "2027-06-14T08:45:00",
+    "end": "2027-06-14T09:45:00",
+    "location": "Eliot Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "preschool-palooza-314",
     "title": "Preschool Palooza",
     "date": "2027-06-14",
@@ -96,6 +362,34 @@
     ],
     "description": "Join Ms. Elise for stories and songs. Best for ages 3 to 6.",
     "source": "library"
+  },
+  {
+    "id": "84893278",
+    "title": "Eliot Instrumental and 4th Grade Chorus Concert (Families)",
+    "date": "2027-06-15",
+    "start": "2027-06-15T08:45:00",
+    "end": "2027-06-15T09:45:00",
+    "location": "Eliot Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84934651",
+    "title": "School Committee Meeting",
+    "date": "2027-06-15",
+    "start": "2027-06-15T18:30:00",
+    "end": "2027-06-15T20:30:00",
+    "location": "Broadmeadow Performance Center, 120 Broad Meadow Rd, Needham, MA 02492, USA",
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "terrific-toddlers-139",
@@ -112,6 +406,34 @@
     "source": "library"
   },
   {
+    "id": "84893294",
+    "title": "Last Day School (No Snow Days)",
+    "date": "2027-06-17",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470247",
+    "title": "Last Day of School Early Release(No Snow Days)",
+    "date": "2027-06-17",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "hugh-hanley-circle-of-songs-10",
     "title": "Hugh Hanley Circle of Songs",
     "date": "2027-06-17",
@@ -124,6 +446,34 @@
     ],
     "description": "Join Hugh Hanley\u00a0 for songs, finger plays and musical activities that are age appropriate, accessible and highly engaging. For ages 2 to 6. https://hughhanley. com/",
     "source": "library"
+  },
+  {
+    "id": "86862978",
+    "title": "NO SCHOOL (Juneteenth)",
+    "date": "2027-06-18",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470275",
+    "title": "No School (Juneteenth Observed)",
+    "date": "2027-06-18",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "boston-classical-guitar-society-community-series-betty-s-bounce-gypsy-jazz-trio",
@@ -180,6 +530,34 @@
     ],
     "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
     "source": "library"
+  },
+  {
+    "id": "86862988",
+    "title": "Last Day School (5 Snow Days)",
+    "date": "2027-06-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470267",
+    "title": "Last Day of School (5 Snow Days) Early Release",
+    "date": "2027-06-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "preschool-palooza-316",

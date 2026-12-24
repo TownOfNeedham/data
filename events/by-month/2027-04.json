@@ -57,6 +57,20 @@
     "source": "library"
   },
   {
+    "id": "81470303",
+    "title": "PreK-12 Early Release",
+    "date": "2027-04-07",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-90",
     "title": "Make Music with Stacey Peasley",
     "date": "2027-04-07",
@@ -113,6 +127,20 @@
     "source": "town"
   },
   {
+    "id": "84891617",
+    "title": "MICCA",
+    "date": "2027-04-09",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "creative-dance-with-needham-dance-theatre-22",
     "title": "Creative Dance with Needham Dance Theatre",
     "date": "2027-04-09",
@@ -141,6 +169,20 @@
     "source": "library"
   },
   {
+    "id": "84891609",
+    "title": "FOM Vocal Support",
+    "date": "2027-04-09",
+    "start": "2027-04-09T19:00:00",
+    "end": "2027-04-09T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "friends-of-the-needham-public-library-sunday-salon-vernon-shetley-noir-in-cinema-today",
     "title": "Friends of the Needham Public Library Sunday Salon: Vernon Shetley, \u201cNoir in Cinema Today\u201d",
     "date": "2027-04-11",
@@ -167,6 +209,20 @@
     ],
     "description": "Join Ms. Elise for stories and songs. Best for ages 3 to 6.",
     "source": "library"
+  },
+  {
+    "id": "84892459",
+    "title": "Town Orchestra MICCA Celebration Concert",
+    "date": "2027-04-14",
+    "start": "2027-04-14T19:00:00",
+    "end": "2027-04-14T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "hugh-hanley-circle-of-songs-8",
@@ -209,6 +265,48 @@
     ],
     "description": "Boston Classical Guitar Society Community Series - David NewsamDavid Newsam has been teaching at Berklee College of Music since 1989 as a member of the Guitar and Professional Music departments. He is the director of the Classical Guitar Chamber program at Berklee and teaches private lessons on classical and jazz guitar.\u2026",
     "source": "library"
+  },
+  {
+    "id": "84893286",
+    "title": "NO SCHOOL (Spring Recess)",
+    "date": "2027-04-19",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470245",
+    "title": "No School (Patriots Day)",
+    "date": "2027-04-19",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470269",
+    "title": "No School (April Recess)",
+    "date": "2027-04-20",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "terrific-toddlers-131",
@@ -281,6 +379,20 @@
     "source": "library"
   },
   {
+    "id": "81470257",
+    "title": "PreK-6 Early Release",
+    "date": "2027-04-28",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "terrific-toddlers-132",
     "title": "Terrific Toddlers",
     "date": "2027-04-28",
@@ -307,5 +419,19 @@
     ],
     "description": "Chill out on early release Wednesday with crafts and games in the Community Room. For sixth graders only!",
     "source": "library"
+  },
+  {
+    "id": "84892485",
+    "title": "NHS Play",
+    "date": "2027-04-30",
+    "start": "2027-04-30T19:00:00",
+    "end": "2027-04-30T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   }
 ]

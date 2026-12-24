@@ -84,6 +84,20 @@
     "source": "town"
   },
   {
+    "id": "81470265",
+    "title": "PreK-6 Early Release",
+    "date": "2026-12-02",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-86",
     "title": "Make Music with Stacey Peasley",
     "date": "2026-12-02",
@@ -180,6 +194,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "84890760",
+    "title": "Pollard Chorus Concert",
+    "date": "2026-12-02",
+    "start": "2026-12-02T19:00:00",
+    "end": "2026-12-02T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "dance-me-a-story-with-jldc-2",
@@ -281,6 +309,20 @@
     "source": "town"
   },
   {
+    "id": "84890780",
+    "title": "Middle School Strings Concert",
+    "date": "2026-12-03",
+    "start": "2026-12-03T19:00:00",
+    "end": "2026-12-03T20:00:00",
+    "location": "TBD",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27846",
     "title": "Eliot School Council",
     "date": "2026-12-04",
@@ -349,6 +391,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "84890782",
+    "title": "FOM Winterfest",
+    "date": "2026-12-04",
+    "start": "2026-12-04T19:00:00",
+    "end": "2026-12-04T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27818",
@@ -757,6 +813,20 @@
     "source": "town"
   },
   {
+    "id": "84890770",
+    "title": "MS Honors Ensembles Concert",
+    "date": "2026-12-09",
+    "start": "2026-12-09T19:00:00",
+    "end": "2026-12-09T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27863",
     "title": "Substance Prevention Alliance of Needham (SPAN) Winter Meeting",
     "date": "2026-12-10",
@@ -769,6 +839,20 @@
     ],
     "description": "Substance Prevention Alliance of Needham (SPAN) Winter Meeting Tuesday, December 10, 2026 8:30 am \u2013 9:45 am In person Rosemary Recreation Complex 178 Rosemary Street, Multi-Purpose Room Needham, MA",
     "source": "town"
+  },
+  {
+    "id": "84890772",
+    "title": "Newman Concert (Students)",
+    "date": "2026-12-10",
+    "start": "2026-12-10T09:15:00",
+    "end": "2026-12-10T10:15:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "fine-motor-skills-6",
@@ -895,6 +979,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "84890762",
+    "title": "Newman Concert (Families)",
+    "date": "2026-12-11",
+    "start": "2026-12-11T09:15:00",
+    "end": "2026-12-11T10:15:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "creative-dance-with-needham-dance-theatre-18",
@@ -1261,6 +1359,20 @@
     "source": "town"
   },
   {
+    "id": "84890756",
+    "title": "Mitchell Instrumental Concert (Students)",
+    "date": "2026-12-16",
+    "start": "2026-12-16T08:45:00",
+    "end": "2026-12-16T09:45:00",
+    "location": "Mitchell Elementary School, 187 Brookline St, Needham, MA 02492, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27903",
     "title": "CONTRIBUTORY RETIREMENT SYSTEM - Hybrid",
     "date": "2026-12-16",
@@ -1471,6 +1583,20 @@
     "source": "town"
   },
   {
+    "id": "84890794",
+    "title": "NHS Chorus and Strings Concert",
+    "date": "2026-12-17",
+    "start": "2026-12-17T19:00:00",
+    "end": "2026-12-17T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27891",
     "title": "ZONING BOARD OF APPEALS",
     "date": "2026-12-17",
@@ -1483,6 +1609,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "84890796",
+    "title": "Mitchell Instrumental Concert (Families)",
+    "date": "2026-12-18",
+    "start": "2026-12-18T08:45:00",
+    "end": "2026-12-18T09:45:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27897",
@@ -1695,6 +1835,20 @@
     "source": "library"
   },
   {
+    "id": "81470263",
+    "title": "PreK-12 Early Release",
+    "date": "2026-12-23",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "terrific-toddlers-114",
     "title": "CANCELED - Terrific Toddlers",
     "date": "2026-12-23",
@@ -1777,6 +1931,21 @@
     ],
     "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
     "source": "library"
+  },
+  {
+    "id": "81470297",
+    "title": "No School (Winter Recess)",
+    "date": "2026-12-24",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-25",

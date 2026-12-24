@@ -14,6 +14,34 @@
     "source": "town"
   },
   {
+    "id": "86874054",
+    "title": "SNOW DATE Elementary Honors Tour (Newman, BM, Eliot)",
+    "date": "2027-02-02",
+    "start": "2027-02-02T07:30:00",
+    "end": "2027-02-02T12:00:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891573",
+    "title": "Sunita Williams Chorus Concert (Students)",
+    "date": "2027-02-03",
+    "start": "2027-02-03T09:15:00",
+    "end": "2027-02-03T10:15:00",
+    "location": "Sunita Williams Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-88",
     "title": "Make Music with Stacey Peasley",
     "date": "2027-02-03",
@@ -26,6 +54,20 @@
     ],
     "description": "Sing and dance with preschool pop star Stacey Peasley. For ages 2 to 6. https://staceypeasley. com/",
     "source": "library"
+  },
+  {
+    "id": "84891587",
+    "title": "Mitchell Chorus Concert (Students)",
+    "date": "2027-02-03",
+    "start": "2027-02-03T11:30:00",
+    "end": "2027-02-03T12:30:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "cup-and-chaucer-an-nfpl-poetry-discussion-group-24",
@@ -57,6 +99,118 @@
     "source": "library"
   },
   {
+    "id": "84891559",
+    "title": "Pollard / NHS Jazz Night",
+    "date": "2027-02-04",
+    "start": "2027-02-04T19:00:00",
+    "end": "2027-02-04T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "86874058",
+    "title": "Broadmeadow Chorus Concert (Families) TBD",
+    "date": "2027-02-05",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891565",
+    "title": "Mitchell Chorus Concert (Families)",
+    "date": "2027-02-05",
+    "start": "2027-02-05T08:45:00",
+    "end": "2027-02-05T09:45:00",
+    "location": "Mitchell Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891589",
+    "title": "Sunita Williams Chorus Concert (Families)",
+    "date": "2027-02-05",
+    "start": "2027-02-05T09:15:00",
+    "end": "2027-02-05T10:15:00",
+    "location": "Sunita Williams Performance Center",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "86874056",
+    "title": "Broadmeadow Chorus Concert (Students)",
+    "date": "2027-02-05",
+    "start": "2027-02-05T13:45:00",
+    "end": "2027-02-05T14:45:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891567",
+    "title": "MS Musical",
+    "date": "2027-02-05",
+    "start": "2027-02-05T19:00:00",
+    "end": "2027-02-05T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891591",
+    "title": "SNOW DATE Pollard / NHS Jazz Night",
+    "date": "2027-02-05",
+    "start": "2027-02-05T19:00:00",
+    "end": "2027-02-05T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "86874052",
+    "title": "MMEA-ED Junior Festival Auditions TBD",
+    "date": "2027-02-06",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "russian-reading-circle-13",
     "title": "Russian Reading Circle",
     "date": "2027-02-06",
@@ -71,6 +225,34 @@
     "source": "library"
   },
   {
+    "id": "84891581",
+    "title": "MS Musical",
+    "date": "2027-02-06",
+    "start": "2027-02-06T14:00:00",
+    "end": "2027-02-06T15:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891553",
+    "title": "MS Musical",
+    "date": "2027-02-06",
+    "start": "2027-02-06T19:00:00",
+    "end": "2027-02-06T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "friends-of-the-needham-public-library-sunday-salon-historian-kellie-carter-jackson-we-refuse",
     "title": "Friends of the Needham Public Library Sunday Salon: Historian Kellie Carter Jackson, \u201cWe Refuse\u201d",
     "date": "2027-02-07",
@@ -83,6 +265,20 @@
     ],
     "description": "Friends of the Needham Public Library Sunday Salon: Historian Kellie Carter Jackson, \u201cWe Refuse\u201dDr. Jackson, a Wellesley College professor, discusses her recent book, We Refuse: A Forceful History of Black Resistance, in which she radically reframes the past and present of Black resistance to white supremacy.\u2026",
     "source": "library"
+  },
+  {
+    "id": "84891555",
+    "title": "SNOW DATE MS Musical",
+    "date": "2027-02-07",
+    "start": "2027-02-07T19:00:00",
+    "end": "2027-02-07T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27905",
@@ -113,6 +309,62 @@
     "source": "library"
   },
   {
+    "id": "84891563",
+    "title": "SNOW DATE MS Musical",
+    "date": "2027-02-08",
+    "start": "2027-02-08T19:00:00",
+    "end": "2027-02-08T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "85121375",
+    "title": "Newman Chorus Concert For School",
+    "date": "2027-02-09",
+    "start": "2027-02-09T09:15:00",
+    "end": "2027-02-09T10:00:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891585",
+    "title": "8th Grade Composition",
+    "date": "2027-02-10",
+    "start": "2027-02-10T19:00:00",
+    "end": "2027-02-10T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "85121373",
+    "title": "Newman Chorus Concert for Families",
+    "date": "2027-02-11",
+    "start": "2027-02-11T09:15:00",
+    "end": "2027-02-11T10:00:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "yoga-with-little-beats-2",
     "title": "Yoga with Little Beats",
     "date": "2027-02-11",
@@ -125,6 +377,20 @@
     ],
     "description": "Yoga with Little Beats! For ages 2 to 5. https://www. littlebeatstda. com/",
     "source": "library"
+  },
+  {
+    "id": "90308799",
+    "title": "Vivi Appointment with Bay State Orthodontics - West Roxbury",
+    "date": "2027-02-11",
+    "start": "2027-02-11T16:00:00",
+    "end": "2027-02-11T16:30:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "creative-dance-with-needham-dance-theatre-20",
@@ -153,6 +419,48 @@
     ],
     "description": "The Inner Child Book Club is for adults who would like to revisit (or read for the first time) classics of children's literature from the past 100 years. Gina, a Children's Reference Librarian, and Rob, the Library Director, will lead discussions of these titles that continue to inspire a new generation of readers.\u2026",
     "source": "library"
+  },
+  {
+    "id": "84891601",
+    "title": "NO SCHOOL (Winter Break)",
+    "date": "2027-02-15",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470281",
+    "title": "No School (Presidents' Day)",
+    "date": "2027-02-15",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470277",
+    "title": "No School (February Recess)",
+    "date": "2027-02-16",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "terrific-toddlers-122",
@@ -237,6 +545,48 @@
     ],
     "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
     "source": "library"
+  },
+  {
+    "id": "84891619",
+    "title": "Pollard/NHS Band Night",
+    "date": "2027-02-24",
+    "start": "2027-02-24T19:00:00",
+    "end": "2027-02-24T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891613",
+    "title": "SNOW DATE Pollard/NHS Band Night",
+    "date": "2027-02-25",
+    "start": "2027-02-25T19:00:00",
+    "end": "2027-02-25T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891605",
+    "title": "NHS Gallery 450 Opening",
+    "date": "2027-02-26",
+    "start": "2027-02-26T07:30:00",
+    "end": "2027-02-26T08:30:00",
+    "location": "NHS Gallery 450",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "music-at-the-blissful-44",

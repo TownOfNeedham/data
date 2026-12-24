@@ -1,5 +1,33 @@
 [
   {
+    "id": "84892479",
+    "title": "NHS Play",
+    "date": "2027-05-01",
+    "start": "2027-05-01T19:00:00",
+    "end": "2027-05-01T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84938699",
+    "title": "Great Hall Concert Series: Adrian Galante with NHS Student Musicians",
+    "date": "2027-05-01",
+    "start": "2027-05-01T19:30:00",
+    "end": "2027-05-01T20:30:00",
+    "location": "Powers Hall, Needham",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27684",
     "title": "(LG) Needham Track Club Great Bear Run",
     "date": "2027-05-02",
@@ -70,6 +98,20 @@
     "source": "library"
   },
   {
+    "id": "85063809",
+    "title": "NHS Chorus and Strings Concert",
+    "date": "2027-05-05",
+    "start": "2027-05-05T19:00:00",
+    "end": "2027-05-05T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "dance-me-a-story-with-jldc-7",
     "title": "Dance Me a Story with JLDC",
     "date": "2027-05-06",
@@ -97,6 +139,48 @@
     ],
     "description": "Seventh in a series\u00a0Presentation is for parents, a craft table for children will be in the back of the room with high schoolers to assist them.",
     "source": "library"
+  },
+  {
+    "id": "84892475",
+    "title": "MS Play",
+    "date": "2027-05-07",
+    "start": "2027-05-07T19:00:00",
+    "end": "2027-05-07T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892445",
+    "title": "MS Play",
+    "date": "2027-05-08",
+    "start": "2027-05-08T14:00:00",
+    "end": "2027-05-08T15:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892455",
+    "title": "MS Play",
+    "date": "2027-05-08",
+    "start": "2027-05-08T19:00:00",
+    "end": "2027-05-08T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27456",
@@ -127,6 +211,48 @@
     "source": "library"
   },
   {
+    "id": "84892449",
+    "title": "Sunita Williams Art Show",
+    "date": "2027-05-11",
+    "start": "2027-05-11T17:00:00",
+    "end": "2027-05-11T18:00:00",
+    "location": "Sunita L. Williams Elementary School, 585 Central Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84958308",
+    "title": "School Committee Meeting",
+    "date": "2027-05-11",
+    "start": "2027-05-11T18:30:00",
+    "end": "2027-05-11T20:30:00",
+    "location": "Broadmeadow Performance Center, 120 Broad Meadow Rd, Needham, MA 02492, USA",
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470279",
+    "title": "PreK-12 Early Release",
+    "date": "2027-05-12",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "yoga-with-little-beats-5",
     "title": "Yoga with Little Beats",
     "date": "2027-05-13",
@@ -139,6 +265,20 @@
     ],
     "description": "Yoga with Little Beats! For ages 2 to 5. https://www. littlebeatstda. com/",
     "source": "library"
+  },
+  {
+    "id": "87905146",
+    "title": "Newman Art Show",
+    "date": "2027-05-13",
+    "start": "2027-05-13T18:15:00",
+    "end": "2027-05-13T19:15:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "creative-dance-with-needham-dance-theatre-23",
@@ -167,6 +307,48 @@
     ],
     "description": "The Inner Child Book Club is for adults who would like to revisit (or read for the first time) classics of children's literature from the past 100 years. Gina, a Children's Reference Librarian, and Rob, the Library Director, will lead discussions of these titles that continue to inspire a new generation of readers.\u2026",
     "source": "library"
+  },
+  {
+    "id": "84892481",
+    "title": "NHS Spring Art Show",
+    "date": "2027-05-14",
+    "start": "2027-05-14T17:00:00",
+    "end": "2027-05-14T19:00:00",
+    "location": "NHS",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892465",
+    "title": "Senior Directed Show",
+    "date": "2027-05-14",
+    "start": "2027-05-14T19:00:00",
+    "end": "2027-05-14T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892469",
+    "title": "Senior Directed Show",
+    "date": "2027-05-15",
+    "start": "2027-05-15T19:00:00",
+    "end": "2027-05-15T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "boston-classical-guitar-society-community-series-jaclyn-jones",
@@ -225,6 +407,20 @@
     "source": "library"
   },
   {
+    "id": "84892435",
+    "title": "NHS Band Concert",
+    "date": "2027-05-19",
+    "start": "2027-05-19T19:00:00",
+    "end": "2027-05-19T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "hugh-hanley-circle-of-songs-9",
     "title": "Hugh Hanley Circle of Songs",
     "date": "2027-05-20",
@@ -237,6 +433,20 @@
     ],
     "description": "Join Hugh Hanley\u00a0 for songs, finger plays and musical activities that are age appropriate, accessible and highly engaging. For ages 2 to 6. https://hughhanley. com/",
     "source": "library"
+  },
+  {
+    "id": "84892453",
+    "title": "Elementary Honors Ensembles Concert",
+    "date": "2027-05-20",
+    "start": "2027-05-20T18:30:00",
+    "end": "2027-05-20T19:30:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "music-at-the-blissful-47",
@@ -281,6 +491,20 @@
     "source": "library"
   },
   {
+    "id": "84892473",
+    "title": "Sunita Williams Chorus Concert (Students)",
+    "date": "2027-05-26",
+    "start": "2027-05-26T09:15:00",
+    "end": "2027-05-26T10:15:00",
+    "location": "Sunita L. Williams Elementary School, 585 Central Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "terrific-toddlers-136",
     "title": "Terrific Toddlers",
     "date": "2027-05-26",
@@ -293,5 +517,90 @@
     ],
     "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
     "source": "library"
+  },
+  {
+    "id": "84892451",
+    "title": "High Rock Chorus Concert",
+    "date": "2027-05-26",
+    "start": "2027-05-26T19:00:00",
+    "end": "2027-05-26T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892467",
+    "title": "Pollard Art Show",
+    "date": "2027-05-27",
+    "start": "2027-05-27T16:00:00",
+    "end": "2027-05-27T18:00:00",
+    "location": "Pollard Middle School, 200 Harris Ave, Needham, MA 02492, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892443",
+    "title": "NHS Pops",
+    "date": "2027-05-27",
+    "start": "2027-05-27T19:00:00",
+    "end": "2027-05-27T20:00:00",
+    "location": "NHS Cafeteria",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892461",
+    "title": "High Rock Band Concert",
+    "date": "2027-05-27",
+    "start": "2027-05-27T19:00:00",
+    "end": "2027-05-27T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84892477",
+    "title": "Sunita Williams Chorus Concert (Families)",
+    "date": "2027-05-28",
+    "start": "2027-05-28T09:15:00",
+    "end": "2027-05-28T10:15:00",
+    "location": "Sunita L. Williams Elementary School, 585 Central Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470285",
+    "title": "No School (Memorial Day)",
+    "date": "2027-05-31",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   }
 ]

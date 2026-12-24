@@ -84,6 +84,21 @@
     "source": "town"
   },
   {
+    "id": "81470251",
+    "title": "No School (Professional Development)",
+    "date": "2026-11-03",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "budding-bookworms-155",
     "title": "Budding Bookworms",
     "date": "2026-11-03",
@@ -295,6 +310,20 @@
     "source": "library"
   },
   {
+    "id": "84890766",
+    "title": "NHS Chorus",
+    "date": "2026-11-05",
+    "start": "2026-11-05T19:00:00",
+    "end": "2026-11-05T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27752",
     "title": "Mitchell School Council",
     "date": "2026-11-06",
@@ -309,6 +338,20 @@
     "source": "town"
   },
   {
+    "id": "84890764",
+    "title": "NHS Art Gallery 450 Opening",
+    "date": "2026-11-06",
+    "start": "2026-11-06T07:30:00",
+    "end": "2026-11-06T08:30:00",
+    "location": "NHS Gallery 450",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "sensory-storytime-63",
     "title": "Sensory Storytime",
     "date": "2026-11-06",
@@ -321,6 +364,20 @@
     ],
     "description": "Designed for children on the autism spectrum and their peers. For ages 2 to 7. Presented by Bierman Autism Centers https://www. biermanautism. com/location/needham-ma/Size is Limited.",
     "source": "library"
+  },
+  {
+    "id": "85063813",
+    "title": "MMEA Senior District Auditions",
+    "date": "2026-11-07",
+    "start": null,
+    "end": null,
+    "location": "Concord-Carlisle High School, 500 Walden St, Concord, MA 01742, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27664",
@@ -729,6 +786,21 @@
     "source": "town"
   },
   {
+    "id": "81470305",
+    "title": "No School (Veterans' Day)",
+    "date": "2026-11-11",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "fine-motor-skills-2",
     "title": "Fine Motor Skills",
     "date": "2026-11-12",
@@ -821,7 +893,8 @@
     "location": "Needham High School Auditorium",
     "url": "https://www.needhamma.gov/Calendar.aspx?EID=27773&month=11&year=2026&day=12&calType=0",
     "tags": [
-      "community-events"
+      "community-events",
+      "fine-performing-arts"
     ],
     "description": null,
     "source": "town"
@@ -1331,6 +1404,20 @@
     "source": "town"
   },
   {
+    "id": "81470307",
+    "title": "PreK-12 Early Release",
+    "date": "2026-11-18",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27814",
     "title": "CONTRIBUTORY RETIREMENT SYSTEM",
     "date": "2026-11-18",
@@ -1497,6 +1584,20 @@
     ],
     "description": "Trustees of Memorial Park Agenda for Wednesday, November 18, 2026, at 7:00pm Memorial Park Field House, 92 Rosemary Street, Needham, MA",
     "source": "town"
+  },
+  {
+    "id": "84890750",
+    "title": "Pollard Band Concert",
+    "date": "2026-11-18",
+    "start": "2026-11-18T19:00:00",
+    "end": "2026-11-18T20:00:00",
+    "location": "Pollard Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "hugh-hanley-circle-of-songs-3",
@@ -1791,6 +1892,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "84938701",
+    "title": "Great Hall Concert Series Herman\u2019s Hermits with NHS Student Musicians",
+    "date": "2026-11-21",
+    "start": "2026-11-21T19:30:00",
+    "end": "2026-11-21T20:30:00",
+    "location": "Powers Hall, Needham MA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27367",
@@ -2101,6 +2216,20 @@
     "source": "library"
   },
   {
+    "id": "81470253",
+    "title": "PreK-12 Early Release",
+    "date": "2026-11-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-85",
     "title": "Make Music with Stacey Peasley",
     "date": "2026-11-25",
@@ -2127,6 +2256,21 @@
     ],
     "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
     "source": "library"
+  },
+  {
+    "id": "81470259",
+    "title": "No School (Thanksgiving Recess)",
+    "date": "2026-11-26",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-27",

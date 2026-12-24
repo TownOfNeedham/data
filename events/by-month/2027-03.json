@@ -26,6 +26,20 @@
     "source": "library"
   },
   {
+    "id": "81470299",
+    "title": "PreK-6 Early Release",
+    "date": "2027-03-03",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "make-music-with-stacey-peasley-89",
     "title": "Make Music with Stacey Peasley",
     "date": "2027-03-03",
@@ -68,6 +82,20 @@
     "source": "library"
   },
   {
+    "id": "85063817",
+    "title": "MMEA ED Junior Festival",
+    "date": "2027-03-05",
+    "start": null,
+    "end": null,
+    "location": "Lincoln-Sudbury Regional High School, 390 Lincoln Rd, Sudbury, MA 01776, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "19th-needhams-annual-art-in-bloom-set-up-day-2",
     "title": "19th Needham's Annual Art in Bloom - Set up day",
     "date": "2027-03-05",
@@ -80,6 +108,20 @@
     ],
     "description": null,
     "source": "library"
+  },
+  {
+    "id": "84891607",
+    "title": "NHS Musical",
+    "date": "2027-03-05",
+    "start": "2027-03-05T19:00:00",
+    "end": "2027-03-05T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "19th-needhams-annual-art-in-bloom-2",
@@ -96,6 +138,34 @@
     "source": "library"
   },
   {
+    "id": "88121508",
+    "title": "Needham Art in Bloom",
+    "date": "2027-03-06",
+    "start": "2027-03-06T09:00:00",
+    "end": "2027-03-06T17:00:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891621",
+    "title": "NHS Musical",
+    "date": "2027-03-06",
+    "start": "2027-03-06T19:00:00",
+    "end": "2027-03-06T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27453",
     "title": "(LG) Pending",
     "date": "2027-03-07",
@@ -108,6 +178,20 @@
     ],
     "description": "Great Hall Performance Foundation promoting Seraph Brass on March 13",
     "source": "town"
+  },
+  {
+    "id": "87755192",
+    "title": "NHS Jazz Ensemble Regional Essentially Ellington ",
+    "date": "2027-03-07",
+    "start": null,
+    "end": null,
+    "location": "New England Conservatory of Music, 290 Huntington Ave, Boston, MA 02115, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "19th-needhams-annual-art-in-bloom-3",
@@ -124,6 +208,34 @@
     "source": "library"
   },
   {
+    "id": "88121510",
+    "title": "Needham Art in Bloom",
+    "date": "2027-03-07",
+    "start": "2027-03-07T13:00:00",
+    "end": "2027-03-07T16:00:00",
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "84891611",
+    "title": "NHS Musical",
+    "date": "2027-03-07",
+    "start": "2027-03-07T14:00:00",
+    "end": "2027-03-07T15:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "preschool-palooza-300",
     "title": "Preschool Palooza",
     "date": "2027-03-08",
@@ -136,6 +248,20 @@
     ],
     "description": "Join Ms. Elise for stories and songs. Best for ages 3 to 6.",
     "source": "library"
+  },
+  {
+    "id": "84891623",
+    "title": "SNOW DATE NHS Musical",
+    "date": "2027-03-08",
+    "start": "2027-03-08T19:00:00",
+    "end": "2027-03-08T20:00:00",
+    "location": "Newman Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "dance-me-a-story-with-jldc-5",
@@ -167,6 +293,20 @@
     "source": "library"
   },
   {
+    "id": "84891599",
+    "title": "NHS Band Concert",
+    "date": "2027-03-11",
+    "start": "2027-03-11T19:00:00",
+    "end": "2027-03-11T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "creative-dance-with-needham-dance-theatre-21",
     "title": "Creative Dance with Needham Dance Theatre",
     "date": "2027-03-12",
@@ -193,6 +333,20 @@
     ],
     "description": "The Inner Child Book Club is for adults who would like to revisit (or read for the first time) classics of children's literature from the past 100 years. Gina, a Children's Reference Librarian, and Rob, the Library Director, will lead discussions of these titles that continue to inspire a new generation of readers.\u2026",
     "source": "library"
+  },
+  {
+    "id": "84938697",
+    "title": "Great Hall Concert Series: Seraph Brass with NHS Student Musicians",
+    "date": "2027-03-13",
+    "start": "2027-03-13T19:30:00",
+    "end": "2027-03-13T20:30:00",
+    "location": "Powers Hall, Needham",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "27615",
@@ -251,6 +405,34 @@
     "source": "library"
   },
   {
+    "id": "88135394",
+    "title": "Broadmeadow Singers at CATH Senior Center",
+    "date": "2027-03-16",
+    "start": "2027-03-16T11:00:00",
+    "end": "2027-03-16T12:00:00",
+    "location": "The Center at the Heights, 300 Hillside Ave, Needham, MA 02494, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470287",
+    "title": "PreK-12 Early Release",
+    "date": "2027-03-17",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "terrific-toddlers-126",
     "title": "Terrific Toddlers",
     "date": "2027-03-17",
@@ -277,6 +459,20 @@
     ],
     "description": "Chill out on early release Wednesday with crafts and games in the Community Room. For sixth graders only!",
     "source": "library"
+  },
+  {
+    "id": "84891597",
+    "title": "MMEA Conference & All State Festival",
+    "date": "2027-03-18",
+    "start": null,
+    "end": null,
+    "location": "Worcester, MA, USA",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "hugh-hanley-circle-of-songs-7",
@@ -335,6 +531,20 @@
     "source": "library"
   },
   {
+    "id": "84891615",
+    "title": "MICCA MS Band and Orchestra Clinics",
+    "date": "2027-03-23",
+    "start": "2027-03-23T15:00:00",
+    "end": "2027-03-23T17:00:00",
+    "location": "Pollard Auditorium; Music Rooms; Lecture Hall",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "terrific-toddlers-127",
     "title": "Terrific Toddlers",
     "date": "2027-03-24",
@@ -361,6 +571,35 @@
     ],
     "description": "Yoga with Little Beats! For ages 2 to 5. https://www. littlebeatstda. com/",
     "source": "library"
+  },
+  {
+    "id": "84891603",
+    "title": "MICCA MS Chorus Clinic",
+    "date": "2027-03-25",
+    "start": "2027-03-25T15:00:00",
+    "end": "2027-03-25T17:00:00",
+    "location": "Pollard Auditorium; Music Room",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
+    "id": "81470273",
+    "title": "No School (Good Friday)",
+    "date": "2027-03-26",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
+    "tags": [
+      "district",
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
   },
   {
     "id": "music-at-the-blissful-45",
