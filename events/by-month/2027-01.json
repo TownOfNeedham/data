@@ -256,7 +256,7 @@
     "title": "MMEA Senior District Festival",
     "date": "2027-01-08",
     "start": null,
-    "end": null,
+    "end": "2027-01-10",
     "location": null,
     "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
     "tags": [
@@ -322,20 +322,6 @@
     "source": "library"
   },
   {
-    "id": "friends-of-the-needham-public-library-sunday-salon-actors-stephen-collins-and-jerry-bisantz-two-guys-walk-into-a-theater",
-    "title": "Friends of the Needham Public Library Sunday Salon: Actors Stephen Collins and Jerry Bisantz, \u201cTwo",
-    "date": "2027-01-10",
-    "start": "2027-01-10T14:00:00",
-    "end": "2027-01-10T15:00:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/friends-of-the-needham-public-library-sunday-salon-actors-stephen-collins-and-jerry-bisantz-two-guys-walk-into-a-theater/",
-    "tags": [
-      "adult"
-    ],
-    "description": "Friends of the Needham Public Library Sunday Salon: Actors Stephen Collins and Jerry Bisantz, \u201cTwo Guys Walk into a Theater\u201dIt\u2019s a guy thing! In scene and song, stage veterans Stephen Collins and Jerry Bisantz present a theatrical journey examining the role of the American Male in the Great American Theater.\u2026",
-    "source": "library"
-  },
-  {
     "id": "27908",
     "title": "\u201cTwo Guys Walk into a Theater\u201d",
     "date": "2027-01-10",
@@ -350,11 +336,25 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-11",
+    "id": "friends-of-the-needham-public-library-sunday-salon-actors-stephen-collins-and-jerry-bisantz-two-guys-walk-into-a-theater",
+    "title": "Friends of the Needham Public Library Sunday Salon: Actors Stephen Collins and Jerry Bisantz, \u201cTwo",
+    "date": "2027-01-10",
+    "start": "2027-01-10T14:00:00",
+    "end": "2027-01-10T15:00:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/friends-of-the-needham-public-library-sunday-salon-actors-stephen-collins-and-jerry-bisantz-two-guys-walk-into-a-theater/",
+    "tags": [
+      "adult"
+    ],
+    "description": "Friends of the Needham Public Library Sunday Salon: Actors Stephen Collins and Jerry Bisantz, \u201cTwo Guys Walk into a Theater\u201dIt\u2019s a guy thing! In scene and song, stage veterans Stephen Collins and Jerry Bisantz present a theatrical journey examining the role of the American Male in the Great American Theater.\u2026",
+    "source": "library"
+  },
+  {
+    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12",
     "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
     "date": "2027-01-11",
     "start": null,
-    "end": null,
+    "end": "2027-01-20",
     "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
     "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
     "tags": [
@@ -404,20 +404,6 @@
     ],
     "description": null,
     "source": "school"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-12",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-12",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
   },
   {
     "id": "90663710",
@@ -546,20 +532,6 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-13",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-13",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "84891579",
     "title": "Sunita Williams Concert (Students)",
     "date": "2027-01-13",
@@ -600,20 +572,6 @@
     ],
     "description": null,
     "source": "school"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-14",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-14",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
   },
   {
     "id": "84890768",
@@ -687,20 +645,6 @@
     "source": "school"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-15",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-15",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "84890784",
     "title": "SNOW DATE Broadmeadow Instrumental Concert (Students)",
     "date": "2027-01-15",
@@ -771,20 +715,6 @@
     "source": "school"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-16",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-16",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "family-craft-2",
     "title": "Family Craft",
     "date": "2027-01-16",
@@ -827,20 +757,6 @@
     "source": "library"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-17",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-17",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "boston-classical-guitar-society-community-series-kim-perlak",
     "title": "Boston Classical Guitar Society Community Series - Kim Perlak",
     "date": "2027-01-17",
@@ -852,20 +768,6 @@
       "adult"
     ],
     "description": "Boston Classical Guitar Society Community Series- Kim PerlakWith performances that express a breadth of tradition, guitarist Kim Perlak has\u00a0\u00a0been recognized as an inspired voice in new American music. Her playing was\u00a0\u00a0praised by The Austin-American Statesman as, \u201cthoughtful, enchanting, vivid\u2026a\u00a0\u00a0songwriter\u02bcs circle without the lyrics,\u201d and by another Austin reviewer as, \u201cmoving\u2026\u00a0the most patriotic thing I\u02bcve experienced in many months.\u2026",
-    "source": "library"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-18",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-18",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
     "source": "library"
   },
   {
@@ -895,20 +797,6 @@
     ],
     "description": null,
     "source": "school"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12-2027-01-19",
-    "title": "Teen Take and Make Craft Pick-Up :  Origami Kit (For Grades 7-12)",
-    "date": "2027-01-19",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-origami-kit-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy (as easy as you make it) origami craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create some fun origami art of your own.\u2026",
-    "source": "library"
   },
   {
     "id": "84891569",

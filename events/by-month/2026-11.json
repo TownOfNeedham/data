@@ -646,20 +646,6 @@
     "source": "town"
   },
   {
-    "id": "budding-bookworms-156",
-    "title": "Budding Bookworms",
-    "date": "2026-11-10",
-    "start": "2026-11-10T10:00:00",
-    "end": "2026-11-10T10:30:00",
-    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/budding-bookworms-156/",
-    "tags": [
-      "children"
-    ],
-    "description": "A Storytime just for baby from newborn to not-yet walking and their caregivers. \u00a0 Rhymes, stories, fingerplays, and bounces in the Storytime room. \u00a0 Size is limited, registration required.",
-    "source": "library"
-  },
-  {
     "id": "27791",
     "title": "Town of Needham Town Clerk - Public Notice",
     "date": "2026-11-10",
@@ -672,6 +658,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "budding-bookworms-156",
+    "title": "Budding Bookworms",
+    "date": "2026-11-10",
+    "start": "2026-11-10T10:00:00",
+    "end": "2026-11-10T10:30:00",
+    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/budding-bookworms-156/",
+    "tags": [
+      "children"
+    ],
+    "description": "A Storytime just for baby from newborn to not-yet walking and their caregivers. \u00a0 Rhymes, stories, fingerplays, and bounces in the Storytime room. \u00a0 Size is limited, registration required.",
+    "source": "library"
   },
   {
     "id": "27776",
@@ -744,20 +744,6 @@
     "source": "town"
   },
   {
-    "id": "needham-library-trustees-board-meeting-november-10-2026-7-00-pm",
-    "title": "Needham Library Trustees Board Meeting - November 10, 2026 @ 7:00 PM",
-    "date": "2026-11-10",
-    "start": "2026-11-10T19:00:00",
-    "end": "2026-11-10T21:00:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/needham-library-trustees-board-meeting-november-10-2026-7-00-pm/",
-    "tags": [
-      "adult"
-    ],
-    "description": "Needham Free Public Library Board of Library Trustees MeetingTuesday, November 10, 2026 at 7:00 P. M. \u00a0Library Community Room and on ZoomJoin from PC, Mac, iPad, or Android:https://us06web. zoom. us/j/88045213623?pwd=T6hVQuNapv2iwRgj1FEkUnP2vHJqhJ. 1Passcode:872189\u00a0Phone one-tap:+13126266799,,88045213623#,,,,*872189# US (Chicago)+16465588656,,88045213623#,,,,*872189# US (New York)Join via audio:+1 312 626 6799 US (Chicago)+1 646 558 8656 US (New York)+1 646 931 3860 US+1 301 715 8592 US (Washington DC)Webinar ID: 880 4521 3623Passcode: 872189International numbers available: https://us06web.\u2026",
-    "source": "library"
-  },
-  {
     "id": "27781",
     "title": "BOARD OF LIBRARY TRUSTEES - HYBRID",
     "date": "2026-11-10",
@@ -784,6 +770,20 @@
     ],
     "description": "NEEDHAM PLANNING BOARD Tuesday, November 10, 2026 7:00 p.m. Charles River Room Public Services Administration Building 500 Dedham Avenue, Needham, MA AND Virtual Meeting using Zoom Meeting ID: 880 4672 5264",
     "source": "town"
+  },
+  {
+    "id": "needham-library-trustees-board-meeting-november-10-2026-7-00-pm",
+    "title": "Needham Library Trustees Board Meeting - November 10, 2026 @ 7:00 PM",
+    "date": "2026-11-10",
+    "start": "2026-11-10T19:00:00",
+    "end": "2026-11-10T21:00:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/needham-library-trustees-board-meeting-november-10-2026-7-00-pm/",
+    "tags": [
+      "adult"
+    ],
+    "description": "Needham Free Public Library Board of Library Trustees MeetingTuesday, November 10, 2026 at 7:00 P. M. \u00a0Library Community Room and on ZoomJoin from PC, Mac, iPad, or Android:https://us06web. zoom. us/j/88045213623?pwd=T6hVQuNapv2iwRgj1FEkUnP2vHJqhJ. 1Passcode:872189\u00a0Phone one-tap:+13126266799,,88045213623#,,,,*872189# US (Chicago)+16465588656,,88045213623#,,,,*872189# US (New York)Join via audio:+1 312 626 6799 US (Chicago)+1 646 558 8656 US (New York)+1 646 931 3860 US+1 301 715 8592 US (Washington DC)Webinar ID: 880 4521 3623Passcode: 872189International numbers available: https://us06web.\u2026",
+    "source": "library"
   },
   {
     "id": "81470305",
@@ -928,6 +928,20 @@
     "source": "town"
   },
   {
+    "id": "84890758",
+    "title": "NHS Band Concert",
+    "date": "2026-11-12",
+    "start": "2026-11-12T19:00:00",
+    "end": "2026-11-12T20:00:00",
+    "location": "NHS Auditorium",
+    "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
+    "tags": [
+      "fine-performing-arts"
+    ],
+    "description": null,
+    "source": "school"
+  },
+  {
     "id": "27797",
     "title": "Needham Human Rights Committee",
     "date": "2026-11-12",
@@ -939,6 +953,20 @@
       "public-meetings-calendar"
     ],
     "description": null,
+    "source": "town"
+  },
+  {
+    "id": "27771",
+    "title": "Board of Assessors Posting and Agenda - Hybrid",
+    "date": "2026-11-13",
+    "start": "2026-11-13T10:00:00",
+    "end": null,
+    "location": "In Person: Highland Conference Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/89653262286",
+    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27771&month=11&year=2026&day=13&calType=0",
+    "tags": [
+      "public-meetings-calendar"
+    ],
+    "description": "Town of Needham Board of Assessors Posting and Agenda Friday, November 13th, 2026 at 10:00 a.m. Town Hall \u2013 Highland Conference Room and ZOOM 1471 Highland Avenue Needham, Massachusetts 02492 To listen and view this hybrid meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: https://needham-k12-ma-us.zoom.us/j/89653262286",
     "source": "town"
   },
   {
@@ -954,20 +982,6 @@
     ],
     "description": "Come twirl, gallop, jump and wiggle as we dance with spirited music and imaginative movement.  Let\u2019s get creative dancing with ribbons, scarves, hula-hoops and more!\r\n\r\nDesigned for young movers and shakers, this lively class is fun and joyful.\r\nWear comfortable clothes, socks.\u2026",
     "source": "library"
-  },
-  {
-    "id": "27771",
-    "title": "Board of Assessors Posting and Agenda - Hybrid",
-    "date": "2026-11-13",
-    "start": "2026-11-13T10:00:00",
-    "end": null,
-    "location": "In Person: Highland Conference Room Via Zoom: https://needham-k12-ma-us.zoom.us/j/89653262286",
-    "url": "https://www.needhamma.gov/Calendar.aspx?EID=27771&month=11&year=2026&day=13&calType=0",
-    "tags": [
-      "public-meetings-calendar"
-    ],
-    "description": "Town of Needham Board of Assessors Posting and Agenda Friday, November 13th, 2026 at 10:00 a.m. Town Hall \u2013 Highland Conference Room and ZOOM 1471 Highland Avenue Needham, Massachusetts 02492 To listen and view this hybrid meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: https://needham-k12-ma-us.zoom.us/j/89653262286",
-    "source": "town"
   },
   {
     "id": "inner-child-book-club-adults-reading-childrens-classics-2",
@@ -1334,20 +1348,6 @@
     "source": "town"
   },
   {
-    "id": "meet-the-author-nathaniel-philbrick-with-the-rush",
-    "title": "Meet the Author: Nathaniel Philbrick with \"The Rush\"",
-    "date": "2026-11-17",
-    "start": "2026-11-17T19:00:00",
-    "end": "2026-11-17T21:00:00",
-    "location": "Powers Hall - Needham Town Hall",
-    "url": "https://needhamma.assabetinteractive.com/calendar/meet-the-author-nathaniel-philbrick-with-the-rush/",
-    "tags": [
-      "adult"
-    ],
-    "description": "The Needham Free Public Library and Friends of the Needham Public Library invite you to a special Meet the Author event with award-winning and bestselling historian Nathaniel Philbrick as he discusses and reads from his new book The Rush: California Gold, the Civil War, and the Making of the Modern World.\u2026",
-    "source": "library"
-  },
-  {
     "id": "27815",
     "title": "Needham Council for Arts and Culture",
     "date": "2026-11-17",
@@ -1388,6 +1388,20 @@
     ],
     "description": "LEGAL NOTICE Planning Board TOWN OF NEEDHAM NOTICE OF HEARING",
     "source": "town"
+  },
+  {
+    "id": "meet-the-author-nathaniel-philbrick-with-the-rush",
+    "title": "Meet the Author: Nathaniel Philbrick with \"The Rush\"",
+    "date": "2026-11-17",
+    "start": "2026-11-17T19:00:00",
+    "end": "2026-11-17T21:00:00",
+    "location": "Powers Hall - Needham Town Hall",
+    "url": "https://needhamma.assabetinteractive.com/calendar/meet-the-author-nathaniel-philbrick-with-the-rush/",
+    "tags": [
+      "adult"
+    ],
+    "description": "The Needham Free Public Library and Friends of the Needham Public Library invite you to a special Meet the Author event with award-winning and bestselling historian Nathaniel Philbrick as he discusses and reads from his new book The Rush: California Gold, the Civil War, and the Making of the Modern World.\u2026",
+    "source": "library"
   },
   {
     "id": "27812",
@@ -1936,34 +1950,6 @@
     "source": "town"
   },
   {
-    "id": "friends-of-the-needham-public-library-sunday-salon-author-bill-leeman-the-long-road-to-annapolis",
-    "title": "Friends of the Needham Public Library Sunday Salon: John Paul Jones: Father of the American Navy",
-    "date": "2026-11-22",
-    "start": "2026-11-22T14:00:00",
-    "end": "2026-11-22T15:00:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/friends-of-the-needham-public-library-sunday-salon-author-bill-leeman-the-long-road-to-annapolis/",
-    "tags": [
-      "adult"
-    ],
-    "description": "Friends of the Needham Public Library Sunday Salon: John Paul Jones: Father of the American NavyDr. Leeman, a Salve Regina University professor, discusses his book, The Long Road to Annapolis, telling the story of Jones, a Scottish \u00e9migr\u00e9 who became a daring sea captain of the Revolutionary War.\u2026",
-    "source": "library"
-  },
-  {
-    "id": "read-to-rocket-the-police-dog-97",
-    "title": "Read to Rocket, the Police Dog",
-    "date": "2026-11-22",
-    "start": "2026-11-22T14:00:00",
-    "end": "2026-11-22T14:15:00",
-    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/read-to-rocket-the-police-dog-97/",
-    "tags": [
-      "children"
-    ],
-    "description": "Officer Rocket loves to listen to young readers.  Reading aloud to a dog helps children build confidence in reading and Rocket is a great audience. Please bring your own book to read or come a few minutes early to pick out one of our many many choices!\u00a0For young readers in Kindergarten through 6th grade.",
-    "source": "library"
-  },
-  {
     "id": "27831",
     "title": "Seussical the Musical",
     "date": "2026-11-22",
@@ -1990,6 +1976,34 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "friends-of-the-needham-public-library-sunday-salon-author-bill-leeman-the-long-road-to-annapolis",
+    "title": "Friends of the Needham Public Library Sunday Salon: John Paul Jones: Father of the American Navy",
+    "date": "2026-11-22",
+    "start": "2026-11-22T14:00:00",
+    "end": "2026-11-22T15:00:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/friends-of-the-needham-public-library-sunday-salon-author-bill-leeman-the-long-road-to-annapolis/",
+    "tags": [
+      "adult"
+    ],
+    "description": "Friends of the Needham Public Library Sunday Salon: John Paul Jones: Father of the American NavyDr. Leeman, a Salve Regina University professor, discusses his book, The Long Road to Annapolis, telling the story of Jones, a Scottish \u00e9migr\u00e9 who became a daring sea captain of the Revolutionary War.\u2026",
+    "source": "library"
+  },
+  {
+    "id": "read-to-rocket-the-police-dog-97",
+    "title": "Read to Rocket, the Police Dog",
+    "date": "2026-11-22",
+    "start": "2026-11-22T14:00:00",
+    "end": "2026-11-22T14:15:00",
+    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/read-to-rocket-the-police-dog-97/",
+    "tags": [
+      "children"
+    ],
+    "description": "Officer Rocket loves to listen to young readers.  Reading aloud to a dog helps children build confidence in reading and Rocket is a great audience. Please bring your own book to read or come a few minutes early to pick out one of our many many choices!\u00a0For young readers in Kindergarten through 6th grade.",
+    "source": "library"
   },
   {
     "id": "read-to-rocket-the-police-dog-98",
@@ -2034,11 +2048,11 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-23",
+    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12",
     "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
     "date": "2026-11-23",
     "start": null,
-    "end": null,
+    "end": "2026-12-01",
     "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
     "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
     "tags": [
@@ -2132,20 +2146,6 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-24",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-24",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "budding-bookworms-158",
     "title": "Budding Bookworms",
     "date": "2026-11-24",
@@ -2202,20 +2202,6 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-25",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-25",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "81470253",
     "title": "PreK-12 Early Release",
     "date": "2026-11-25",
@@ -2244,25 +2230,11 @@
     "source": "library"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-26",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-26",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "81470259",
     "title": "No School (Thanksgiving Recess)",
     "date": "2026-11-26",
     "start": null,
-    "end": null,
+    "end": "2026-11-28",
     "location": null,
     "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
     "tags": [
@@ -2271,20 +2243,6 @@
     ],
     "description": null,
     "source": "school"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-27",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-27",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
   },
   {
     "id": "teen-movie-afternoon-in-the-teen-room-avengers-endgame-2019",
@@ -2298,20 +2256,6 @@
       "young-adult"
     ],
     "description": "Teens are welcome to enjoy the next in a few Marvel movies watched in the teen room in prep for Avenger's Doomsday release on December 18th, 2026. Some snacks and refreshments provided, but feel free to bring your own food!\r\n(2019, Rating: PG-13)\u2026",
-    "source": "library"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-28",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-28",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
     "source": "library"
   },
   {
@@ -2355,20 +2299,6 @@
     ],
     "description": null,
     "source": "town"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-29",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-29",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
   },
   {
     "id": "27370",
@@ -2427,20 +2357,6 @@
     "source": "library"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12-2026-11-30",
-    "title": "Teen Take and Make Craft Pick-Up :  Sewing Project, Adorable DIY Monsters (For Grades 7-12)",
-    "date": "2026-11-30",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-sewing-project-adorable-diy-monsters-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Looking for something different and maybe out of the box?\u00a0 Register for this easy (as easy as you make it) sewing craft kit!\u00a0 Everything is included that you might need (minus the scissors) to create a fabric monster of your own.\u2026",
-    "source": "library"
-  },
-  {
     "id": "teen-group-teen-room-edition",
     "title": "Teen Group - Teen Room Edition!",
     "date": "2026-11-30",
@@ -2483,20 +2399,6 @@
     "source": "library"
   },
   {
-    "id": "read-to-rocket-the-police-dog-105",
-    "title": "Read to Rocket, the Police Dog",
-    "date": "2026-11-30",
-    "start": "2026-11-30T16:30:00",
-    "end": "2026-11-30T16:45:00",
-    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/read-to-rocket-the-police-dog-105/",
-    "tags": [
-      "children"
-    ],
-    "description": "Officer Rocket loves to listen to young readers.  Reading aloud to a dog helps children build confidence in reading and Rocket is a great audience. Please bring your own book to read or come a few minutes early to pick out one of our many many choices!\u00a0For young readers in Kindergarten through 6th grade.",
-    "source": "library"
-  },
-  {
     "id": "27855",
     "title": "Commissioners of Trust Funds- Hybrid",
     "date": "2026-11-30",
@@ -2509,6 +2411,20 @@
     ],
     "description": "Town of Needham Posting and Agenda Commissioners of Trust Funds Monday, November 30, 2026, at 4:30 p.m. Zoom \u2013 Great Plain Room, Town Hall 1471 Highland Avenue Needham, Massachusetts 02492 To listen and view this meeting on a phone, computer, laptop, or tablet, download the \u201cZoom Cloud Meeting\u201d app in any app store or at www.zoom.us. At the above date and time, click on \u201cJoin a Meeting\u201d and enter the meeting or click the link below to join the webinar: https://needham-k12-ma-us.zoom.us/j/84508606552?pwd=UlLFnihQUvLIkzsuiae9nvZIgJNXWZ.1 Webinar ID: 845 0860 6552 Passcode: 473408",
     "source": "town"
+  },
+  {
+    "id": "read-to-rocket-the-police-dog-105",
+    "title": "Read to Rocket, the Police Dog",
+    "date": "2026-11-30",
+    "start": "2026-11-30T16:30:00",
+    "end": "2026-11-30T16:45:00",
+    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/read-to-rocket-the-police-dog-105/",
+    "tags": [
+      "children"
+    ],
+    "description": "Officer Rocket loves to listen to young readers.  Reading aloud to a dog helps children build confidence in reading and Rocket is a great audience. Please bring your own book to read or come a few minutes early to pick out one of our many many choices!\u00a0For young readers in Kindergarten through 6th grade.",
+    "source": "library"
   },
   {
     "id": "27843",

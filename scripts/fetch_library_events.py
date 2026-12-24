@@ -26,6 +26,16 @@ library-run programs. Those have category-none and link to
 /meeting-and-study-rooms/<slug>/ instead of /calendar/<slug>/ -- we filter
 them out by that URL path, since they aren't library events.
 
+A multi-day listing (e.g. a take-and-make kit available for pickup all
+week) is rendered by the source as one <div class="listing-event"> per
+pickup day, all sharing the same data-slug -- see merge_multiday_listings,
+which collapses an unbroken run of those back into a single event with
+"end" set (same spanning-bar treatment as a multi-day school closure; see
+fetch_school_events.py), rather than leaving it as several single-day
+rows. A slug whose days have a gap is left split, each occurrence getting
+a date-suffixed id instead, since collapsing it would misrepresent the
+gap days as also available.
+
 Respects the site's robots.txt (Crawl-delay: 20) via --delay.
 """
 import argparse
@@ -35,7 +45,7 @@ import re
 import sys
 import time
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -147,6 +157,50 @@ def parse_event(div):
     }
 
 
+def is_contiguous(dates):
+    """True if sorted ISO date strings form an unbroken run of calendar
+    days, e.g. a take-and-make kit available for pickup every day of its
+    run (see merge_multiday_listings)."""
+    days = sorted(date.fromisoformat(d) for d in dates)
+    return all((b - a).days == 1 for a, b in zip(days, days[1:]))
+
+
+def merge_multiday_listings(events_by_id_date):
+    """Collapses a multi-day listing's one-row-per-pickup-day rows (see the
+    module docstring) back into a single event spanning the whole run,
+    same spanning-bar treatment as a multi-day school closure (see
+    fetch_school_events.py's parse_event) -- rather than leaving it as
+    several separate single-day rows, each only disambiguated by a
+    date-suffixed id. Only merges a run with no gaps: a kit offered on
+    scattered, non-consecutive days would misrepresent the days in between
+    as also available if shown as one unbroken bar."""
+    occurrences_by_id = defaultdict(list)
+    for (event_id, _event_date), event in events_by_id_date.items():
+        occurrences_by_id[event_id].append(event)
+
+    merged = []
+    for event_id, occurrences in occurrences_by_id.items():
+        occurrences.sort(key=lambda e: e["date"])
+        if len(occurrences) == 1:
+            merged.append(occurrences[0])
+            continue
+        dates = [e["date"] for e in occurrences]
+        if is_contiguous(dates):
+            event = dict(occurrences[0])
+            last_day = date.fromisoformat(dates[-1])
+            event["end"] = (last_day + timedelta(days=1)).isoformat()
+            merged.append(event)
+        else:
+            # Disambiguate the output "id" for each occurrence so it still
+            # gets a unique id (used for deep-linking to a specific
+            # occurrence in the calendar UI).
+            for event in occurrences:
+                event = dict(event)
+                event["id"] = f"{event['id']}-{event['date']}"
+                merged.append(event)
+    return merged
+
+
 def fetch_month(session, year, month):
     url = month_url(year, month)
     r = session.get(url, timeout=30)
@@ -192,17 +246,7 @@ def main():
         if i < args.months - 1:
             time.sleep(args.delay)
 
-    # Disambiguate the output "id" for any slug that recurs across multiple
-    # dates, so each occurrence still gets a unique id (used for deep-linking
-    # to a specific occurrence in the calendar UI).
-    dates_per_id = defaultdict(set)
-    for event_id, event_date in events:
-        dates_per_id[event_id].add(event_date)
-    for event in events.values():
-        if len(dates_per_id[event["id"]]) > 1:
-            event["id"] = f"{event['id']}-{event['date']}"
-
-    ordered = sorted(events.values(), key=lambda e: (e["date"] or "", e["start"] or ""))
+    ordered = sorted(merge_multiday_listings(events), key=lambda e: (e["date"] or "", e["start"] or ""))
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)

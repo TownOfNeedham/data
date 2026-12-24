@@ -210,20 +210,6 @@
     "source": "school"
   },
   {
-    "id": "dance-me-a-story-with-jldc-2",
-    "title": "Dance Me a Story with JLDC",
-    "date": "2026-12-03",
-    "start": "2026-12-03T10:00:00",
-    "end": "2026-12-03T10:30:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/dance-me-a-story-with-jldc-2/",
-    "tags": [
-      "children"
-    ],
-    "description": "A story and dancing for children ages 1 to 5.\r\n\r\nWith Joanne Langione Dance Center https://jldancecenter. com/specialevents/",
-    "source": "library"
-  },
-  {
     "id": "27825",
     "title": "Needham Community Council's Holiday Boutique",
     "date": "2026-12-03",
@@ -236,6 +222,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "dance-me-a-story-with-jldc-2",
+    "title": "Dance Me a Story with JLDC",
+    "date": "2026-12-03",
+    "start": "2026-12-03T10:00:00",
+    "end": "2026-12-03T10:30:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/dance-me-a-story-with-jldc-2/",
+    "tags": [
+      "children"
+    ],
+    "description": "A story and dancing for children ages 1 to 5.\r\n\r\nWith Joanne Langione Dance Center https://jldancecenter. com/specialevents/",
+    "source": "library"
   },
   {
     "id": "fine-motor-skills-5",
@@ -365,20 +365,6 @@
     "source": "town"
   },
   {
-    "id": "sensory-storytime-64",
-    "title": "Sensory Storytime",
-    "date": "2026-12-04",
-    "start": "2026-12-04T10:00:00",
-    "end": "2026-12-04T10:30:00",
-    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/sensory-storytime-64/",
-    "tags": [
-      "children"
-    ],
-    "description": "Designed for children on the autism spectrum and their peers. For ages 2 to 7. Presented by Bierman Autism Centers https://www. biermanautism. com/location/needham-ma/Size is Limited.",
-    "source": "library"
-  },
-  {
     "id": "27827",
     "title": "Needham Community Council's Holiday Boutique",
     "date": "2026-12-04",
@@ -391,6 +377,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "sensory-storytime-64",
+    "title": "Sensory Storytime",
+    "date": "2026-12-04",
+    "start": "2026-12-04T10:00:00",
+    "end": "2026-12-04T10:30:00",
+    "location": "Children's Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/sensory-storytime-64/",
+    "tags": [
+      "children"
+    ],
+    "description": "Designed for children on the autism spectrum and their peers. For ages 2 to 7. Presented by Bierman Autism Centers https://www. biermanautism. com/location/needham-ma/Size is Limited.",
+    "source": "library"
   },
   {
     "id": "84890782",
@@ -421,20 +421,6 @@
     "source": "town"
   },
   {
-    "id": "gwendolyns-nutty-nutcracker",
-    "title": "Gwendolyn's Nutty Nutcracker",
-    "date": "2026-12-05",
-    "start": "2026-12-05T10:00:00",
-    "end": "2026-12-05T10:30:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/gwendolyns-nutty-nutcracker/",
-    "tags": [
-      "children"
-    ],
-    "description": "Local author David Ira Rottenberg will read his book, \"Gwendolyn's Nutty Nutcracker. \" He will be joined by local ballet students from the Community Dance Academy at Walnut Hill who will perform a delightful stage version of the story. Meet the author, meet the dancers! Wear your tutus! Fun for all!Best for ages 3 to 10.",
-    "source": "library"
-  },
-  {
     "id": "27828",
     "title": "Needham Community Council's Holiday Boutique",
     "date": "2026-12-05",
@@ -447,6 +433,20 @@
     ],
     "description": null,
     "source": "town"
+  },
+  {
+    "id": "gwendolyns-nutty-nutcracker",
+    "title": "Gwendolyn's Nutty Nutcracker",
+    "date": "2026-12-05",
+    "start": "2026-12-05T10:00:00",
+    "end": "2026-12-05T10:30:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/gwendolyns-nutty-nutcracker/",
+    "tags": [
+      "children"
+    ],
+    "description": "Local author David Ira Rottenberg will read his book, \"Gwendolyn's Nutty Nutcracker. \" He will be joined by local ballet students from the Community Dance Academy at Walnut Hill who will perform a delightful stage version of the story. Meet the author, meet the dancers! Wear your tutus! Fun for all!Best for ages 3 to 10.",
+    "source": "library"
   },
   {
     "id": "chinese-storytime-39",
@@ -1723,11 +1723,11 @@
     "source": "library"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-21",
+    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12",
     "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
     "date": "2026-12-21",
     "start": null,
-    "end": null,
+    "end": "2026-12-28",
     "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
     "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
     "tags": [
@@ -1748,20 +1748,6 @@
       "children"
     ],
     "description": "Join Librarian Elise for an interactive themed storytime with books, music and movement!Ages 3-6",
-    "source": "library"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-22",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-22",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
     "source": "library"
   },
   {
@@ -1821,20 +1807,6 @@
     "source": "town"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-23",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-23",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
-    "source": "library"
-  },
-  {
     "id": "81470263",
     "title": "PreK-12 Early Release",
     "date": "2026-12-23",
@@ -1849,20 +1821,6 @@
     "source": "school"
   },
   {
-    "id": "terrific-toddlers-114",
-    "title": "CANCELED - Terrific Toddlers",
-    "date": "2026-12-23",
-    "start": "2026-12-23T10:00:00",
-    "end": "2026-12-23T10:30:00",
-    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/terrific-toddlers-114/",
-    "tags": [
-      "children"
-    ],
-    "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
-    "source": "library"
-  },
-  {
     "id": "27909",
     "title": "Council of Economic Advisors Subcommittee on Commercial Use Definitions- REMOTE",
     "date": "2026-12-23",
@@ -1875,6 +1833,20 @@
     ],
     "description": "Council of Economic Advisors Subcommittee on Commercial Use Definitions Wednesday, December 23, 2026 10:00 a.m. Remote only meeting via Zoom webinar Zoom Link: https://needham-k12-ma-us.zoom.us/j/82594537810 Webinar ID: 825 9453 7810",
     "source": "town"
+  },
+  {
+    "id": "terrific-toddlers-114",
+    "title": "CANCELED - Terrific Toddlers",
+    "date": "2026-12-23",
+    "start": "2026-12-23T10:00:00",
+    "end": "2026-12-23T10:30:00",
+    "location": "Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/terrific-toddlers-114/",
+    "tags": [
+      "children"
+    ],
+    "description": "Join Ms. Lisa for stories and songs. Best for ages 2 and 3.",
+    "source": "library"
   },
   {
     "id": "read-to-rocket-the-police-dog-112",
@@ -1919,25 +1891,11 @@
     "source": "library"
   },
   {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-24",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-24",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
-    "source": "library"
-  },
-  {
     "id": "81470297",
     "title": "No School (Winter Recess)",
     "date": "2026-12-24",
     "start": null,
-    "end": null,
+    "end": "2027-01-02",
     "location": null,
     "url": "https://www.needham.k12.ma.us/calendars/online_school_calendar",
     "tags": [
@@ -1946,48 +1904,6 @@
     ],
     "description": null,
     "source": "school"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-25",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-25",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
-    "source": "library"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-26",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-26",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
-    "source": "library"
-  },
-  {
-    "id": "teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12-2026-12-27",
-    "title": "Teen Take and Make Craft Pick-Up : No Sew Fleece Pillows (For Grades 7-12)",
-    "date": "2026-12-27",
-    "start": null,
-    "end": null,
-    "location": "Teen Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/teen-take-and-make-craft-pick-up-no-sew-fleece-pillows-for-grades-7-12/",
-    "tags": [
-      "young-adult"
-    ],
-    "description": "Our Young Adult Librarian, Erin, has another take home craft for teens!\u00a0 Register for this program to bring home a bag for yourself to be completed on your own time :)Last month we were sewing things - this month we're just tying things!\u00a0 Are you somewhere in grades 7 - 12?\u00a0 Like to be creative?\u00a0 Register for this easy do it yourself kit!\u00a0 Everything is included that you might need cover a pillow (including the pillow!)\u00a0 If you choose not to cover the pillow provided, maybe cover another favorite pillow instead!Registration is limited to the first 16 people at the moment, each participant will need to sign up individually for a kit.\u2026",
-    "source": "library"
   },
   {
     "id": "magic-by-george",

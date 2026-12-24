@@ -27,6 +27,17 @@ fetch across both calendars below) is unique site-wide, not just within one
 calendar -- same scheme as the town source's EID -- so that alone is used
 as "id", with no per-calendar prefix needed.
 
+Multi-day all-day events (e.g. "No School (Winter Recess)") keep one JSON
+object per event rather than being split into one per day -- the real
+localEndDate is kept in "end" (bumped a day past is own inclusive date,
+since FullCalendar's all-day "end" is exclusive; see parse_event) so the
+site's calendar renders it as a single spanning bar. A month-spanning
+instance of this (e.g. Dec 24 - Jan 1) only gets written into its start
+month's by-month shard (see partition_school_events.py) -- dayGridMonth's
+view-padding into the adjacent month covers the common case, but a direct
+deep link into a bare listMonth view of the tail month alone (no padding)
+would miss it.
+
 The district calendar aggregates entries from every department calendar
 (e.g. a district-wide closure also gets posted individually to the
 fine/performing-arts calendar), so the same real event can show up twice
@@ -55,7 +66,7 @@ import json
 import re
 import sys
 import time
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -118,8 +129,20 @@ def fetch_month(session, calendar_id, portlet_instance_id, year, month):
 
 def parse_event(raw, page_url, tag):
     is_all_day = raw["isAllDay"]
-    start = None if is_all_day else raw["localStartDate"].replace(" ", "T")
-    end = None if is_all_day else raw["localEndDate"].replace(" ", "T")
+    start_date = raw["localStartDate"][:10]
+    end_date = raw["localEndDate"][:10]
+
+    if is_all_day:
+        start = None
+        # calendar.js's toCalendarEvent feeds "end" straight to FullCalendar,
+        # whose all-day "end" is exclusive -- so a closure that really runs
+        # through end_date (inclusive) needs end_date+1 here to render
+        # through that last day. Single-day all-day events keep "end" null,
+        # same as before (FullCalendar needs no end at all for those).
+        end = (date.fromisoformat(end_date) + timedelta(days=1)).isoformat() if end_date != start_date else None
+    else:
+        start = raw["localStartDate"].replace(" ", "T")
+        end = raw["localEndDate"].replace(" ", "T")
 
     location = raw["location"] or None
 
@@ -135,7 +158,7 @@ def parse_event(raw, page_url, tag):
     return {
         "id": str(raw["eventID"]),
         "title": raw["name"],
-        "date": raw["localStartDate"][:10],
+        "date": start_date,
         "start": start,
         "end": end,
         "location": location,

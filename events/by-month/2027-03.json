@@ -86,7 +86,7 @@
     "title": "MMEA ED Junior Festival",
     "date": "2027-03-05",
     "start": null,
-    "end": null,
+    "end": "2027-03-07",
     "location": "Lincoln-Sudbury Regional High School, 390 Lincoln Rd, Sudbury, MA 01776, USA",
     "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
     "tags": [
@@ -124,20 +124,6 @@
     "source": "school"
   },
   {
-    "id": "19th-needhams-annual-art-in-bloom-2",
-    "title": "19th Needham's Annual Art in Bloom",
-    "date": "2027-03-06",
-    "start": "2027-03-06T09:00:00",
-    "end": "2027-03-06T17:00:00",
-    "location": "2nd Floor, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, First Floor Lobby, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/19th-needhams-annual-art-in-bloom-2/",
-    "tags": [
-      "adult"
-    ],
-    "description": "19th Annual Needham's Art in Bloom\u00a0\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Saturday March 7\u00a0 \u00a0 9am-5pm LIVE Floral Demonstration at 11:00 AM\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Sunday March 8   1 pm-4pm LIVE Floral Demonstration at 1:30 PMNeedham\u2019s Art in Bloom, now in its 19th year, was modeled after the annual spring Art in Bloom presented by the Museum of Fine Arts in Boston.\u2026",
-    "source": "library"
-  },
-  {
     "id": "88121508",
     "title": "Needham Art in Bloom",
     "date": "2027-03-06",
@@ -150,6 +136,20 @@
     ],
     "description": null,
     "source": "school"
+  },
+  {
+    "id": "19th-needhams-annual-art-in-bloom-2",
+    "title": "19th Needham's Annual Art in Bloom",
+    "date": "2027-03-06",
+    "start": "2027-03-06T09:00:00",
+    "end": "2027-03-06T17:00:00",
+    "location": "2nd Floor, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, First Floor Lobby, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/19th-needhams-annual-art-in-bloom-2/",
+    "tags": [
+      "adult"
+    ],
+    "description": "19th Annual Needham's Art in Bloom\u00a0\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Saturday March 7\u00a0 \u00a0 9am-5pm LIVE Floral Demonstration at 11:00 AM\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Sunday March 8   1 pm-4pm LIVE Floral Demonstration at 1:30 PMNeedham\u2019s Art in Bloom, now in its 19th year, was modeled after the annual spring Art in Bloom presented by the Museum of Fine Arts in Boston.\u2026",
+    "source": "library"
   },
   {
     "id": "84891621",
@@ -194,20 +194,6 @@
     "source": "school"
   },
   {
-    "id": "19th-needhams-annual-art-in-bloom-3",
-    "title": "19th Needham's Annual Art in Bloom",
-    "date": "2027-03-07",
-    "start": "2027-03-07T13:00:00",
-    "end": "2027-03-07T16:00:00",
-    "location": "2nd Floor, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, First Floor Lobby, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
-    "url": "https://needhamma.assabetinteractive.com/calendar/19th-needhams-annual-art-in-bloom-3/",
-    "tags": [
-      "adult"
-    ],
-    "description": "19th Annual Needham's Art in Bloom\u00a0\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Saturday March 7\u00a0 \u00a0 9am-5pm LIVE Floral Demonstration at 11:00 AM\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Sunday March 8\u00a0 \u00a0 \u00a0 \u00a01 pm-4pm LIVE Floral Demonstration at 1:30 PMNeedham\u2019s Art in Bloom, now in its 19th year, was modeled after the annual spring Art in Bloom presented by the Museum of Fine Arts in Boston.\u2026",
-    "source": "library"
-  },
-  {
     "id": "88121510",
     "title": "Needham Art in Bloom",
     "date": "2027-03-07",
@@ -220,6 +206,20 @@
     ],
     "description": null,
     "source": "school"
+  },
+  {
+    "id": "19th-needhams-annual-art-in-bloom-3",
+    "title": "19th Needham's Annual Art in Bloom",
+    "date": "2027-03-07",
+    "start": "2027-03-07T13:00:00",
+    "end": "2027-03-07T16:00:00",
+    "location": "2nd Floor, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, First Floor Lobby, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494, Library Community Room, Needham Free Public Library, 1139 Highland Avenue, Needham, MA, 02494",
+    "url": "https://needhamma.assabetinteractive.com/calendar/19th-needhams-annual-art-in-bloom-3/",
+    "tags": [
+      "adult"
+    ],
+    "description": "19th Annual Needham's Art in Bloom\u00a0\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Saturday March 7\u00a0 \u00a0 9am-5pm LIVE Floral Demonstration at 11:00 AM\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Sunday March 8\u00a0 \u00a0 \u00a0 \u00a01 pm-4pm LIVE Floral Demonstration at 1:30 PMNeedham\u2019s Art in Bloom, now in its 19th year, was modeled after the annual spring Art in Bloom presented by the Museum of Fine Arts in Boston.\u2026",
+    "source": "library"
   },
   {
     "id": "84891611",
@@ -465,7 +465,7 @@
     "title": "MMEA Conference & All State Festival",
     "date": "2027-03-18",
     "start": null,
-    "end": null,
+    "end": "2027-03-21",
     "location": "Worcester, MA, USA",
     "url": "https://www.needham.k12.ma.us/cms/One.aspx?portalId=64513&pageId=3723866",
     "tags": [
