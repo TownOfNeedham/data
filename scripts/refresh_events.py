@@ -2,15 +2,17 @@
 """
 Coordinator for stage 1 of the event pipeline: fetches upcoming events from
 all three sources (town, library, school), partitions each into the shared
-events/by-month/*.json shards, then scans those shards for likely
-cross-source duplicates.
+events/by-month/*.json shards, regenerates events/filters.json from those
+shards, then scans the shards for likely cross-source duplicates.
 
 Each fetch+partition pair here is exactly fetch_<source>_events.py followed
 by partition_<source>_events.py, run with their own defaults (see those
-scripts' docstrings for source-specific details); the final step is
-find_cross_source_duplicates.py, which never modifies the shards -- it just
-(re)writes staging/cross_source_duplicate_candidates.jsonl for a human to
-review.
+scripts' docstrings for source-specific details); after all three,
+extract_filters.py rebuilds events/filters.json (see that script's
+docstring for why the calendar sidebar needs it) and
+find_cross_source_duplicates.py scans for likely duplicates, never
+modifying the shards -- it just (re)writes
+staging/cross_source_duplicate_candidates.jsonl for a human to review.
 
 This script does not merge anything. Once a human has reviewed the
 candidates file and appended verdicts to
@@ -52,6 +54,8 @@ def main():
     for source in SOURCES:
         run(f"fetch_{source}_events.py", *fetch_extra)
         run(f"partition_{source}_events.py")
+
+    run("extract_filters.py")
 
     find_extra = []
     if args.min_ratio is not None:

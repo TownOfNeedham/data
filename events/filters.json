@@ -1,0 +1,17 @@
+{
+  "library": [
+    "adult",
+    "children",
+    "young-adult"
+  ],
+  "school": [
+    "district",
+    "fine-performing-arts"
+  ],
+  "town": [
+    "community-events",
+    "fine-performing-arts",
+    "memorial-park-trustees-sign-board",
+    "public-meetings-calendar"
+  ]
+}
