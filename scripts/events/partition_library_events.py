@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Partitions staging/needham_library_events.jsonl (one JSON object per
-upcoming library event, written by scripts/fetch_library_events.py) into
+upcoming library event, written by fetch_library_events.py) into
 events/by-month/<YYYY-MM>.json, one shard per calendar month,
 so the site's FullCalendar widgets (assets/js/calendar.js, on the home page
 and /events/) can fetch just the month(s) currently in view instead of the

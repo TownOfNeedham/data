@@ -18,7 +18,7 @@ Each shard covers every parcel on that tax map, not just ones already
 scraped into the jsonl: GIS quick-facts (address, owner, assessed value,
 etc.) come from needham_parcels.geojson, which already covers all ~10,900
 parcels, so a shard entry exists — and the standalone detail page has
-something to show — even before scripts/fetch_parcel_details.py reaches
+something to show — even before fetch_parcel_details.py reaches
 that parcel.
 
 Output:

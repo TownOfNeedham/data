@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-Partitions staging/needham_town_events.jsonl (one JSON object per upcoming
-Town of Needham calendar event, written by scripts/fetch_town_events.py)
-into events/by-month/<YYYY-MM>.json, one shard per calendar month -- the
-same shared shards the library source partitions into (see
-partition_library_events.py for the shard format and why each source only
-ever replaces its own "source"-tagged entries within a shard).
+Partitions staging/needham_school_events.jsonl (one JSON object per
+upcoming Needham Public Schools calendar event, written by
+fetch_school_events.py) into events/by-month/<YYYY-MM>.json, one
+shard per calendar month -- the same shared shards the town and library
+sources partition into (see partition_library_events.py for the shard
+format and why each source only ever replaces its own "source"-tagged
+entries within a shard).
 
 Partition key: the event's "date" field's "YYYY-MM" prefix (e.g.
 "2026-12-01" -> "2026-12"). Within a shard, entries are sorted by (date,
@@ -18,7 +19,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-SOURCE = "town"
+SOURCE = "school"
 
 
 def sort_key(event):
@@ -49,7 +50,7 @@ def load_shard(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--in", dest="in_path", default="staging/needham_town_events.jsonl")
+    parser.add_argument("--in", dest="in_path", default="staging/needham_school_events.jsonl")
     parser.add_argument("--out-dir", default="events/by-month")
     args = parser.parse_args()
 
