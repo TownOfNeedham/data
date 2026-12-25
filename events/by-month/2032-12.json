@@ -1,26 +1,44 @@
 [
   {
-    "id": "federal-2032-12-24",
+    "id": "holiday-christmas-day-2032-12-24",
     "title": "Christmas Day",
     "date": "2032-12-24",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
+    "tags": [
+      "federal"
+    ],
     "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "source": "holidays"
   },
   {
-    "id": "federal-2032-12-31",
+    "id": "holiday-christmas-day-2032-12-25",
+    "title": "Christmas Day",
+    "date": "2032-12-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [
+      "massachusetts"
+    ],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "holidays"
+  },
+  {
+    "id": "holiday-new-years-day-2032-12-31",
     "title": "New Year's Day",
     "date": "2032-12-31",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
+    "tags": [
+      "federal"
+    ],
     "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "source": "holidays"
   }
 ]

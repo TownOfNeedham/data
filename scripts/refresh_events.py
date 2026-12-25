@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """
 Coordinator for stage 1 of the event pipeline: fetches upcoming events from
-all three scraped sources (town, library, school) plus the two computed
-holiday sources (federal, Massachusetts state), partitions each into the
-shared events/by-month/*.json shards, regenerates events/filters.json from
-those shards, then scans the shards for likely cross-source duplicates.
+all three scraped sources (town, library, school) plus the computed
+holidays source (federal and Massachusetts state, merged -- see
+fetch_holidays.py), partitions each into the shared events/by-month/*.json
+shards, regenerates events/filters.json from those shards, then scans the
+shards for likely cross-source duplicates.
 
 Each scraped source's fetch+partition pair is exactly fetch_<source>_events.py
 followed by partition_<source>_events.py, run with their own defaults (see
 those scripts' docstrings for source-specific details) and forwarding
---months/--start. The holiday sources don't take those: a year's holidays
-are a fixed, computed/API-sourced list rather than a scraped window, so
-fetch_federal_holidays.py and fetch_ma_holidays.py just take their own
---years (default: this year and next) -- see those scripts' docstrings.
-After all five, extract_filters.py rebuilds events/filters.json (see that
+--months/--start. fetch_holidays.py/partition_holidays.py don't take those:
+a year's holidays are a fixed, computed list rather than a scraped window,
+so fetch_holidays.py just takes its own --years (default: this year through
+9 years out) -- see its docstring.
+After all four, extract_filters.py rebuilds events/filters.json (see that
 script's docstring for why the calendar sidebar needs it) and
 find_cross_source_duplicates.py scans for likely duplicates, never
 modifying the shards -- it just (re)writes
@@ -35,7 +36,6 @@ from pathlib import Path
 SCRIPTS_DIR = Path(__file__).resolve().parent
 
 SOURCES = ["town", "library", "school"]
-HOLIDAY_SOURCES = ["federal", "ma"]
 
 
 def run(script, *args):
@@ -61,9 +61,8 @@ def main():
         run(f"fetch_{source}_events.py", *fetch_extra)
         run(f"partition_{source}_events.py")
 
-    for source in HOLIDAY_SOURCES:
-        run(f"fetch_{source}_holidays.py")
-        run(f"partition_{source}_holidays.py")
+    run("fetch_holidays.py")
+    run("partition_holidays.py")
 
     run("extract_filters.py")
 

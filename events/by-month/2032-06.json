@@ -1,14 +1,30 @@
 [
   {
-    "id": "federal-2032-06-18",
-    "title": "Juneteenth National Independence Day",
+    "id": "holiday-juneteenth-2032-06-18",
+    "title": "Juneteenth",
     "date": "2032-06-18",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
+    "tags": [
+      "federal"
+    ],
     "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "source": "holidays"
+  },
+  {
+    "id": "holiday-juneteenth-2032-06-19",
+    "title": "Juneteenth",
+    "date": "2032-06-19",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [
+      "massachusetts"
+    ],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "holidays"
   }
 ]

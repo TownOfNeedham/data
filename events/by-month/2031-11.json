@@ -1,26 +1,32 @@
 [
   {
-    "id": "federal-2031-11-11",
+    "id": "holiday-veterans-day-2031-11-11",
     "title": "Veterans Day",
     "date": "2031-11-11",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
-    "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "tags": [
+      "federal",
+      "massachusetts"
+    ],
+    "description": "Federal and Massachusetts state holiday -- government offices closed.",
+    "source": "holidays"
   },
   {
-    "id": "federal-2031-11-27",
+    "id": "holiday-thanksgiving-day-2031-11-27",
     "title": "Thanksgiving Day",
     "date": "2031-11-27",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
-    "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "tags": [
+      "federal",
+      "massachusetts"
+    ],
+    "description": "Federal and Massachusetts state holiday -- government offices closed.",
+    "source": "holidays"
   }
 ]

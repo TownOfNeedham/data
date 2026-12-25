@@ -1,27 +1,18 @@
 [
   {
-    "id": "ma-2027-01-01",
-    "title": "New Year's Day",
-    "date": "2027-01-01",
-    "start": null,
-    "end": null,
-    "location": null,
-    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
-    "tags": [],
-    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
-    "source": "massachusetts-holidays"
-  },
-  {
-    "id": "federal-2027-01-01",
+    "id": "holiday-new-years-day-2027-01-01",
     "title": "New Year's Day",
     "date": "2027-01-01",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
-    "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "tags": [
+      "federal",
+      "massachusetts"
+    ],
+    "description": "Federal and Massachusetts state holiday -- government offices closed.",
+    "source": "holidays"
   },
   {
     "id": "27918",
@@ -823,28 +814,19 @@
     "source": "school"
   },
   {
-    "id": "ma-2027-01-18",
-    "title": "Martin Luther King, Jr. Day",
-    "date": "2027-01-18",
-    "start": null,
-    "end": null,
-    "location": null,
-    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
-    "tags": [],
-    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
-    "source": "massachusetts-holidays"
-  },
-  {
-    "id": "federal-2027-01-18",
+    "id": "holiday-mlk-day-2027-01-18",
     "title": "Martin Luther King, Jr. Day",
     "date": "2027-01-18",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
-    "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "tags": [
+      "federal",
+      "massachusetts"
+    ],
+    "description": "Federal and Massachusetts state holiday -- government offices closed.",
+    "source": "holidays"
   },
   {
     "id": "84891569",

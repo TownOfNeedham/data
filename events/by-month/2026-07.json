@@ -1,26 +1,30 @@
 [
   {
-    "id": "federal-2026-07-03",
+    "id": "holiday-independence-day-2026-07-03",
     "title": "Independence Day",
     "date": "2026-07-03",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
+    "tags": [
+      "federal"
+    ],
     "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "source": "holidays"
   },
   {
-    "id": "ma-2026-07-04",
+    "id": "holiday-independence-day-2026-07-04",
     "title": "Independence Day",
     "date": "2026-07-04",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
-    "tags": [],
+    "tags": [
+      "massachusetts"
+    ],
     "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
-    "source": "massachusetts-holidays"
+    "source": "holidays"
   }
 ]

@@ -295,16 +295,18 @@
     "source": "school"
   },
   {
-    "id": "ma-2027-04-19",
+    "id": "holiday-patriots-day-2027-04-19",
     "title": "Patriots' Day",
     "date": "2027-04-19",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
-    "tags": [],
+    "tags": [
+      "massachusetts"
+    ],
     "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
-    "source": "massachusetts-holidays"
+    "source": "holidays"
   },
   {
     "id": "81470269",

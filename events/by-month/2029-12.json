@@ -1,14 +1,17 @@
 [
   {
-    "id": "federal-2029-12-25",
+    "id": "holiday-christmas-day-2029-12-25",
     "title": "Christmas Day",
     "date": "2029-12-25",
     "start": null,
     "end": null,
     "location": null,
     "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
-    "tags": [],
-    "description": "Federal holiday -- US government offices closed.",
-    "source": "federal-holidays"
+    "tags": [
+      "federal",
+      "massachusetts"
+    ],
+    "description": "Federal and Massachusetts state holiday -- government offices closed.",
+    "source": "holidays"
   }
 ]
