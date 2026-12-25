@@ -1906,6 +1906,30 @@
     "source": "school"
   },
   {
+    "id": "ma-2026-12-25",
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "massachusetts-holidays"
+  },
+  {
+    "id": "federal-2026-12-25",
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  },
+  {
     "id": "magic-by-george",
     "title": "Magic by George",
     "date": "2026-12-28",

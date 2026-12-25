@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ma-2027-11-11",
+    "title": "Veterans Day",
+    "date": "2027-11-11",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "massachusetts-holidays"
+  },
+  {
+    "id": "federal-2027-11-11",
+    "title": "Veterans Day",
+    "date": "2027-11-11",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  },
+  {
+    "id": "ma-2027-11-25",
+    "title": "Thanksgiving Day",
+    "date": "2027-11-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "massachusetts-holidays"
+  },
+  {
+    "id": "federal-2027-11-25",
+    "title": "Thanksgiving Day",
+    "date": "2027-11-25",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  }
+]

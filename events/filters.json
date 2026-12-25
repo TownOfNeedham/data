@@ -1,9 +1,11 @@
 {
+  "federal-holidays": [],
   "library": [
     "adult",
     "children",
     "young-adult"
   ],
+  "massachusetts-holidays": [],
   "school": [
     "district",
     "fine-performing-arts"

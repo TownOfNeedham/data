@@ -1,0 +1,26 @@
+[
+  {
+    "id": "federal-2032-12-24",
+    "title": "Christmas Day",
+    "date": "2032-12-24",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  },
+  {
+    "id": "federal-2032-12-31",
+    "title": "New Year's Day",
+    "date": "2032-12-31",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  }
+]

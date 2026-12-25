@@ -1,0 +1,26 @@
+[
+  {
+    "id": "federal-2035-11-12",
+    "title": "Veterans Day",
+    "date": "2035-11-12",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  },
+  {
+    "id": "federal-2035-11-22",
+    "title": "Thanksgiving Day",
+    "date": "2035-11-22",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  }
+]

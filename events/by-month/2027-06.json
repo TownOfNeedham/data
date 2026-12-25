@@ -476,6 +476,30 @@
     "source": "school"
   },
   {
+    "id": "federal-2027-06-18",
+    "title": "Juneteenth National Independence Day",
+    "date": "2027-06-18",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+    "tags": [],
+    "description": "Federal holiday -- US government offices closed.",
+    "source": "federal-holidays"
+  },
+  {
+    "id": "ma-2027-06-19",
+    "title": "Juneteenth",
+    "date": "2027-06-19",
+    "start": null,
+    "end": null,
+    "location": null,
+    "url": "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm",
+    "tags": [],
+    "description": "Massachusetts state holiday -- state, county, and municipal offices closed.",
+    "source": "massachusetts-holidays"
+  },
+  {
     "id": "boston-classical-guitar-society-community-series-betty-s-bounce-gypsy-jazz-trio",
     "title": "Boston Classical Guitar Society Community Series - Betty\u2019s Bounce Gypsy Jazz Trio",
     "date": "2027-06-20",
