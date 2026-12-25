@@ -38,9 +38,6 @@ from pathlib import Path
 MONDAY = 0
 THURSDAY = 3
 
-OPM_URL = "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
-MA_URL = "https://www.sec.state.ma.us/divisions/cis/legal-holidays.htm"
-
 
 def nth_weekday(year, month, weekday, n):
     first = date(year, month, 1)
@@ -71,21 +68,24 @@ def ma_observed(d):
     return d + timedelta(days=1) if d.weekday() == 6 else d
 
 
-# Each holiday's un-shifted calendar date, plus which jurisdiction(s)
-# recognize it -- Patriots' Day is the one Massachusetts-only entry.
+# Each holiday's un-shifted calendar date, which jurisdiction(s) recognize
+# it (Patriots' Day is the one Massachusetts-only entry), and a Wikipedia
+# article about that specific holiday -- actually explains what it is,
+# unlike the OPM/Commonwealth pages this used to link to, which are just
+# dense per-jurisdiction policy listings of every holiday at once.
 HOLIDAYS = [
-    ("new-years-day", "New Year's Day", lambda year: date(year, 1, 1), True, True),
-    ("mlk-day", "Martin Luther King, Jr. Day", lambda year: nth_weekday(year, 1, MONDAY, 3), True, True),
-    ("washingtons-birthday", "Washington's Birthday", lambda year: nth_weekday(year, 2, MONDAY, 3), True, True),
-    ("patriots-day", "Patriots' Day", lambda year: nth_weekday(year, 4, MONDAY, 3), False, True),
-    ("memorial-day", "Memorial Day", lambda year: last_weekday(year, 5, MONDAY), True, True),
-    ("juneteenth", "Juneteenth", lambda year: date(year, 6, 19), True, True),
-    ("independence-day", "Independence Day", lambda year: date(year, 7, 4), True, True),
-    ("labor-day", "Labor Day", lambda year: nth_weekday(year, 9, MONDAY, 1), True, True),
-    ("columbus-day", "Columbus Day", lambda year: nth_weekday(year, 10, MONDAY, 2), True, True),
-    ("veterans-day", "Veterans Day", lambda year: date(year, 11, 11), True, True),
-    ("thanksgiving-day", "Thanksgiving Day", lambda year: nth_weekday(year, 11, THURSDAY, 4), True, True),
-    ("christmas-day", "Christmas Day", lambda year: date(year, 12, 25), True, True),
+    ("new-years-day", "New Year's Day", lambda year: date(year, 1, 1), True, True, "https://en.wikipedia.org/wiki/New_Year%27s_Day"),
+    ("mlk-day", "Martin Luther King, Jr. Day", lambda year: nth_weekday(year, 1, MONDAY, 3), True, True, "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Day"),
+    ("washingtons-birthday", "Washington's Birthday", lambda year: nth_weekday(year, 2, MONDAY, 3), True, True, "https://en.wikipedia.org/wiki/Washington%27s_Birthday"),
+    ("patriots-day", "Patriots' Day", lambda year: nth_weekday(year, 4, MONDAY, 3), False, True, "https://en.wikipedia.org/wiki/Patriots%27_Day"),
+    ("memorial-day", "Memorial Day", lambda year: last_weekday(year, 5, MONDAY), True, True, "https://en.wikipedia.org/wiki/Memorial_Day"),
+    ("juneteenth", "Juneteenth", lambda year: date(year, 6, 19), True, True, "https://en.wikipedia.org/wiki/Juneteenth"),
+    ("independence-day", "Independence Day", lambda year: date(year, 7, 4), True, True, "https://en.wikipedia.org/wiki/Independence_Day_(United_States)"),
+    ("labor-day", "Labor Day", lambda year: nth_weekday(year, 9, MONDAY, 1), True, True, "https://en.wikipedia.org/wiki/Labor_Day_(United_States)"),
+    ("columbus-day", "Columbus Day", lambda year: nth_weekday(year, 10, MONDAY, 2), True, True, "https://en.wikipedia.org/wiki/Columbus_Day"),
+    ("veterans-day", "Veterans Day", lambda year: date(year, 11, 11), True, True, "https://en.wikipedia.org/wiki/Veterans_Day"),
+    ("thanksgiving-day", "Thanksgiving Day", lambda year: nth_weekday(year, 11, THURSDAY, 4), True, True, "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)"),
+    ("christmas-day", "Christmas Day", lambda year: date(year, 12, 25), True, True, "https://en.wikipedia.org/wiki/Christmas"),
 ]
 
 
@@ -97,7 +97,7 @@ def describe(tags):
     return "Massachusetts state holiday -- state, county, and municipal offices closed."
 
 
-def make_event(slug, title, d, tags):
+def make_event(slug, title, d, tags, url):
     return {
         "id": f"holiday-{slug}-{d.isoformat()}",
         "title": title,
@@ -105,7 +105,7 @@ def make_event(slug, title, d, tags):
         "start": None,
         "end": None,
         "location": None,
-        "url": OPM_URL if "federal" in tags else MA_URL,
+        "url": url,
         "tags": tags,
         "description": describe(tags),
     }
@@ -113,18 +113,18 @@ def make_event(slug, title, d, tags):
 
 def fetch_year(year):
     events = []
-    for slug, title, rule, is_federal, is_massachusetts in HOLIDAYS:
+    for slug, title, rule, is_federal, is_massachusetts, url in HOLIDAYS:
         raw = rule(year)
         federal_date = federal_observed(raw) if is_federal else None
         ma_date = ma_observed(raw) if is_massachusetts else None
 
         if federal_date is not None and ma_date is not None and federal_date == ma_date:
-            events.append(make_event(slug, title, federal_date, ["federal", "massachusetts"]))
+            events.append(make_event(slug, title, federal_date, ["federal", "massachusetts"], url))
         else:
             if federal_date is not None:
-                events.append(make_event(slug, title, federal_date, ["federal"]))
+                events.append(make_event(slug, title, federal_date, ["federal"], url))
             if ma_date is not None:
-                events.append(make_event(slug, title, ma_date, ["massachusetts"]))
+                events.append(make_event(slug, title, ma_date, ["massachusetts"], url))
     return events
 
 
